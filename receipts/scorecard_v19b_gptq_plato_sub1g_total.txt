@@ -1,0 +1,25 @@
+Chantless V19b-GPTQ-Plato-Sub1G-Total — TRUE <= 0.98 GiB TOTAL ALL-IN (INCLUDING 253 MiB FP16 VAE!)
+====================================================================================================
+Listening Board : http://atlas-omarchy:8787/#chantless-v19-sub1g-total
+Export Location : toymaker:~/chantless_sub1g/out_models/v19b_gptq_plato_sub1g_total/  (also mirrored on turbo:~/v19_eval/models/v19b_gptq_plato_sub1g_total/)
+AR+NAR GGUF     : 783,179,776 B (0.7294 GiB = 746.90 MiB)
+FP16 VAE + Side : 265,356,271 B (253.06 MiB)
+TOTAL ALL-IN    : 1,048,536,047 B (0.9765 GiB = 999.96 MiB)
+SHA-256 (GGUF)  : dbe4cd6c62350fad76cfbffd0c98d0b3b131159095fe6080274264df12ab2944
+S2 Zero Rows    : 4414 verified byte-exact zero
+
+Gate / Metric                  | Base Q8_0 (4.22G) | V6.8 (1.54G)    | V17f (1.23G)    | V19b (0.977G ALL-IN!)
+-------------------------------|-------------------|-----------------|-----------------|----------------------
+AR+NAR GGUF Size               | 3.971 GiB         | 1.289 GiB       | 0.981 GiB       | 0.729 GiB
+TOTAL Package (incl. FP16 VAE) | 4.218 GiB         | 1.536 GiB       | 1.228 GiB       | 0.9765 GiB (<1 GiB!)
+G1 Paired MR-STFT / CLAP A2A   | 0.00 dB / 1.000   | 3.49 dB / .9980 | 4.16 dB / .9968 | 5.23 dB / .9868
+G2 Free-12 PQ / CE / CU        | 8.11 / 7.83 / 8.13| 8.08 / 7.86/8.09| 8.07 / 7.79/8.10| 8.02 / 7.72 / 8.03
+G3 CLAP PromptCos / DistCos    | .656 / 1.000      | .624 / .9913    | .629 / .9744    | .626 / .9755
+G3B Sax Matches / Min Score    | 2/3 / .375        | 3/3 / .518      | 3/3 / .522      | 3/3 / .508
+G5 4-Stem Pass / Avg Voc dB    | 7/12 / -36.6 dB   | 5/12 / -28.4 dB | 10/12 / -38.3 dB| 8/12 / -31.7 dB (>Base!)
+G6 ABC_OK / Runaways           | 12/12 / 0         | 12/12 / 0       | 12/12 / 0       | 11/12 / 0 (0/32 runaways!)
+G8 Hist-15 / Worst Tail PQ     | 12/15 / 7.57      | 13/15 / 6.75    | 15/15 / 7.47    | 11/15 / 7.25
+G9 W4 Mud / Dyn / Air / Drone  | 34.1%/11.4/1.04%  | 33.7%/10.8/.332 | 31.8%/12.0/.318 | 32.5%/17.4/2.31%/.252
+G10 0-58s Free-12 / Jazz       | 12/12 / -         | 10/12 / 8/9     | 11/12 / -       | 11/12 / 5/9
+G11 Rule of Three Free / Jazz  | 2/12 / -          | 8/12 / 7/9      | -               | 4/12 / 5/9 (keyMod .068/.064)
+SYCL Render Speed (Free-12)    | ~1.2x             | ~2.4x           | ~2.8x           | 3.1x-3.5x (Pair6: 6.1x!)

@@ -1,0 +1,3577 @@
+{
+  "slug": "v20c_v17far_nar3840_088g",
+  "listening_board": "http://atlas-omarchy:8787/#chantless-v20-088g",
+  "build": {
+    "slug": "v20c_v17far_nar3840_088g",
+    "ar_source": "v17f_astra_supreme_0981g_final (100% byte-exact)",
+    "nar_teacher": "v6_8_body_modulate_brush (Q8_0 6144-wide NAR)",
+    "method": "100% Byte-Exact V17f AR (0.5426 GiB, ZERO IQ2_XXS/IQ2_XS) + Theorem 1B Gauge + Sequential Coupled Ridge-Heal NAR-3840 + Cholesky GPTQ (ZERO IQ2_XXS/IQ2_XS) + 2-Round On-Policy RK2 Polish",
+    "ar_intermediate_size": 6144,
+    "nar_intermediate_size": 3840,
+    "size_bytes": 942333952,
+    "size_gib": 0.87762,
+    "delta_vs_v19b_gib": 0.14822,
+    "vae_bytes": 265218656,
+    "sidecars_bytes": 137615,
+    "total_all_in_bytes": 1207690223,
+    "total_all_in_gib": 1.12475,
+    "sha256": "a9378ffc98f07dd58bb17a1e4da1e2912960436768dc951c1ac4d4b66975a413",
+    "nar_gptq_init": {
+      "open_0_8": 0.13846,
+      "mid_20_40": 0.16805,
+      "tail_40_60": 0.18346,
+      "tail_lp": 0.02999,
+      "hf_dt": 0.26643
+    },
+    "nar_reloaded": {
+      "open_0_8": 0.08569,
+      "mid_20_40": 0.096,
+      "tail_40_60": 0.10665,
+      "tail_lp": 0.01142,
+      "hf_dt": 0.16947,
+      "best_step": 360
+    },
+    "elapsed_s": 929.2
+  },
+  "gates_1_to_7": {
+    "slug": "v20c_v17far_nar3840_088g",
+    "gate1_paired6": {
+      "mr_stft_db": 4.5317,
+      "mean_band_corr": 0.983,
+      "crisp_hi_corr": 0.987,
+      "clap_a2a": 0.9903,
+      "paired_PQ": 7.9083,
+      "paired_dPQ": -0.122,
+      "paired_CE": 7.8868,
+      "paired_dCE": -0.0125,
+      "mean_abs_dLUFS": 0.29,
+      "mean_dHF_flat": -0.0031
+    },
+    "gate2_aes12": {
+      "PQ": 8.0268,
+      "CE": 7.8046,
+      "PC": 5.5717,
+      "CU": 8.0782
+    },
+    "gate3_clap12": {
+      "prompt_cos": 0.642,
+      "dist_cos_vs_base": 0.9769,
+      "inst_top1_matches": 7,
+      "sax_min_score": 0.5074
+    },
+    "gate4_physics12": {
+      "lufs": -15.7217,
+      "crest": 17.0975,
+      "stereo": 0.2903,
+      "hf_flat": 0.2361,
+      "air_pct": 0.8278
+    },
+    "gate5_stems12": {
+      "pass_count": 9,
+      "voc_db_avg": -36.0542,
+      "voc_peak1s_max": -1.56,
+      "vocal_bleed_count": 3
+    },
+    "gate6_comp12": {
+      "abc_ok_count": 12,
+      "abc_median": 1404,
+      "loop_locked_count": 0,
+      "variety_avg": 0.7679,
+      "sec_evol_avg": 0.3911
+    },
+    "paired6_tracks": {
+      "sax01_midnight_tenor": {
+        "mr_stft_db": 4.7074,
+        "band_corr": {
+          "sub_bass": 0.9881,
+          "warmth": 0.9714,
+          "keys_mid": 0.9855,
+          "crisp_hi": 0.9938
+        },
+        "mean_band_corr": 0.9847,
+        "crisp_hi_corr": 0.9938,
+        "hf_crisp_ratio": 0.9495,
+        "clap_a2a": 0.9886,
+        "PQ": 8.141,
+        "dPQ": -0.154,
+        "CE": 7.915,
+        "dCE": -0.131,
+        "dLUFS": -0.09,
+        "dHF_flat": -0.0081
+      },
+      "sax02_rainy_alto": {
+        "mr_stft_db": 4.3975,
+        "band_corr": {
+          "sub_bass": 0.981,
+          "warmth": 0.9748,
+          "keys_mid": 0.984,
+          "crisp_hi": 0.991
+        },
+        "mean_band_corr": 0.9827,
+        "crisp_hi_corr": 0.991,
+        "hf_crisp_ratio": 0.9987,
+        "clap_a2a": 0.9875,
+        "PQ": 8.381,
+        "dPQ": -0.064,
+        "CE": 8.257,
+        "dCE": -0.045,
+        "dLUFS": -0.1,
+        "dHF_flat": 0.0104
+      },
+      "piano01_cafe_felt": {
+        "mr_stft_db": 4.7122,
+        "band_corr": {
+          "sub_bass": 0.9847,
+          "warmth": 0.9696,
+          "keys_mid": 0.9868,
+          "crisp_hi": 0.9929
+        },
+        "mean_band_corr": 0.9835,
+        "crisp_hi_corr": 0.9929,
+        "hf_crisp_ratio": 0.95,
+        "clap_a2a": 0.9924,
+        "PQ": 8.179,
+        "dPQ": -0.083,
+        "CE": 8.018,
+        "dCE": 0.019,
+        "dLUFS": -0.24,
+        "dHF_flat": -0.0046
+      },
+      "guitar01_warm_hollow": {
+        "mr_stft_db": 4.5192,
+        "band_corr": {
+          "sub_bass": 0.9915,
+          "warmth": 0.9815,
+          "keys_mid": 0.9795,
+          "crisp_hi": 0.9841
+        },
+        "mean_band_corr": 0.9842,
+        "crisp_hi_corr": 0.9841,
+        "hf_crisp_ratio": 0.9399,
+        "clap_a2a": 0.9943,
+        "PQ": 7.347,
+        "dPQ": -0.396,
+        "CE": 7.702,
+        "dCE": -0.049,
+        "dLUFS": 0.56,
+        "dHF_flat": -0.0009
+      },
+      "trumpet01_muted_noir": {
+        "mr_stft_db": 4.3828,
+        "band_corr": {
+          "sub_bass": 0.9885,
+          "warmth": 0.9725,
+          "keys_mid": 0.9902,
+          "crisp_hi": 0.977
+        },
+        "mean_band_corr": 0.982,
+        "crisp_hi_corr": 0.977,
+        "hf_crisp_ratio": 0.9872,
+        "clap_a2a": 0.9916,
+        "PQ": 7.317,
+        "dPQ": -0.046,
+        "CE": 7.821,
+        "dCE": 0.004,
+        "dLUFS": 0.43,
+        "dHF_flat": 0.0008
+      },
+      "strings01_nujabes_cello": {
+        "mr_stft_db": 4.4713,
+        "band_corr": {
+          "sub_bass": 0.9834,
+          "warmth": 0.973,
+          "keys_mid": 0.9835,
+          "crisp_hi": 0.9834
+        },
+        "mean_band_corr": 0.9808,
+        "crisp_hi_corr": 0.9834,
+        "hf_crisp_ratio": 0.9969,
+        "clap_a2a": 0.9875,
+        "PQ": 8.085,
+        "dPQ": 0.011,
+        "CE": 7.608,
+        "dCE": 0.127,
+        "dLUFS": -0.33,
+        "dHF_flat": -0.016
+      }
+    },
+    "free12_tracks": {
+      "sax01_midnight_tenor": {
+        "PQ": 8.257,
+        "CE": 8.052,
+        "PC": 5.709,
+        "CU": 8.185,
+        "clap_prompt": 0.649,
+        "inst_expected": "saxophone",
+        "inst_pred": "saxophone",
+        "inst_exp_score": 0.5074,
+        "inst_match": true,
+        "lufs": -14.35,
+        "crest": 16.46,
+        "stereo": 0.264,
+        "hf_flat": 0.2223,
+        "air_pct": 0.93,
+        "voc_db": -61.13,
+        "voc_peak1s_db": -51.8,
+        "drums_db": -4.83,
+        "note_attack": 4.32,
+        "tonality": 0.999,
+        "stem_ok": true,
+        "detectors": {
+          "vocal_bleed": false,
+          "drums_fail": false,
+          "bass_smear": false,
+          "note_mush": false
+        },
+        "abc_chars": 2022,
+        "abc_ok": true,
+        "variety": 0.539,
+        "sec_evol": 0.345,
+        "loop_locked": false,
+        "rt": 2.11511
+      },
+      "sax02_rainy_alto": {
+        "PQ": 7.877,
+        "CE": 8.12,
+        "PC": 5.346,
+        "CU": 8.101,
+        "clap_prompt": 0.6655,
+        "inst_expected": "saxophone",
+        "inst_pred": "saxophone",
+        "inst_exp_score": 0.6189,
+        "inst_match": true,
+        "lufs": -16.56,
+        "crest": 17.54,
+        "stereo": 0.137,
+        "hf_flat": 0.2625,
+        "air_pct": 0.379,
+        "voc_db": -50.86,
+        "voc_peak1s_db": -34.39,
+        "drums_db": -3.09,
+        "note_attack": 3.88,
+        "tonality": 0.999,
+        "stem_ok": true,
+        "detectors": {
+          "vocal_bleed": false,
+          "drums_fail": false,
+          "bass_smear": false,
+          "note_mush": false
+        },
+        "abc_chars": 954,
+        "abc_ok": true,
+        "variety": 0.748,
+        "sec_evol": 0.379,
+        "loop_locked": false,
+        "rt": 2.7727
+      },
+      "sax03_velvet_soprano": {
+        "PQ": 8.327,
+        "CE": 8.211,
+        "PC": 5.643,
+        "CU": 8.284,
+        "clap_prompt": 0.6741,
+        "inst_expected": "saxophone",
+        "inst_pred": "saxophone",
+        "inst_exp_score": 0.5973,
+        "inst_match": true,
+        "lufs": -14.77,
+        "crest": 16.18,
+        "stereo": 0.322,
+        "hf_flat": 0.1749,
+        "air_pct": 0.543,
+        "voc_db": -25.54,
+        "voc_peak1s_db": -10.52,
+        "drums_db": -4.99,
+        "note_attack": 4.25,
+        "tonality": 1.0,
+        "stem_ok": true,
+        "detectors": {
+          "vocal_bleed": false,
+          "drums_fail": false,
+          "bass_smear": false,
+          "note_mush": false
+        },
+        "abc_chars": 890,
+        "abc_ok": true,
+        "variety": 0.86,
+        "sec_evol": 0.389,
+        "loop_locked": false,
+        "rt": 2.81692
+      },
+      "piano01_cafe_felt": {
+        "PQ": 7.546,
+        "CE": 7.727,
+        "PC": 5.875,
+        "CU": 7.684,
+        "clap_prompt": 0.585,
+        "inst_expected": "piano",
+        "inst_pred": "saxophone",
+        "inst_exp_score": 0.3474,
+        "inst_match": false,
+        "lufs": -14.81,
+        "crest": 16.2,
+        "stereo": 0.169,
+        "hf_flat": 0.2374,
+        "air_pct": 0.438,
+        "voc_db": -10.27,
+        "voc_peak1s_db": -1.56,
+        "drums_db": -2.42,
+        "note_attack": 4.13,
+        "tonality": 0.999,
+        "stem_ok": false,
+        "detectors": {
+          "vocal_bleed": true,
+          "drums_fail": false,
+          "bass_smear": false,
+          "note_mush": false
+        },
+        "abc_chars": 1765,
+        "abc_ok": true,
+        "variety": 0.721,
+        "sec_evol": 0.398,
+        "loop_locked": false,
+        "rt": 2.27859
+      },
+      "rhodes01_rainy_night": {
+        "PQ": 7.901,
+        "CE": 7.672,
+        "PC": 5.6,
+        "CU": 8.103,
+        "clap_prompt": 0.6395,
+        "inst_expected": "rhodes",
+        "inst_pred": "rhodes",
+        "inst_exp_score": 0.4062,
+        "inst_match": true,
+        "lufs": -14.83,
+        "crest": 16.89,
+        "stereo": 0.412,
+        "hf_flat": 0.2027,
+        "air_pct": 0.678,
+        "voc_db": -55.47,
+        "voc_peak1s_db": -51.78,
+        "drums_db": -2.26,
+        "note_attack": 3.77,
+        "tonality": 0.999,
+        "stem_ok": true,
+        "detectors": {
+          "vocal_bleed": false,
+          "drums_fail": false,
+          "bass_smear": false,
+          "note_mush": false
+        },
+        "abc_chars": 979,
+        "abc_ok": true,
+        "variety": 0.87,
+        "sec_evol": 0.322,
+        "loop_locked": false,
+        "rt": 2.81557
+      },
+      "guitar01_warm_hollow": {
+        "PQ": 7.682,
+        "CE": 7.687,
+        "PC": 5.718,
+        "CU": 8.011,
+        "clap_prompt": 0.6891,
+        "inst_expected": "guitar",
+        "inst_pred": "saxophone",
+        "inst_exp_score": 0.3809,
+        "inst_match": false,
+        "lufs": -15.39,
+        "crest": 16.78,
+        "stereo": 0.179,
+        "hf_flat": 0.2484,
+        "air_pct": 0.893,
+        "voc_db": -26.87,
+        "voc_peak1s_db": -11.45,
+        "drums_db": -2.37,
+        "note_attack": 5.59,
+        "tonality": 0.999,
+        "stem_ok": true,
+        "detectors": {
+          "vocal_bleed": false,
+          "drums_fail": false,
+          "bass_smear": false,
+          "note_mush": false
+        },
+        "abc_chars": 1002,
+        "abc_ok": true,
+        "variety": 0.874,
+        "sec_evol": 0.387,
+        "loop_locked": false,
+        "rt": 2.79307
+      },
+      "vibes01_midnight_lounge": {
+        "PQ": 7.746,
+        "CE": 7.613,
+        "PC": 5.555,
+        "CU": 7.92,
+        "clap_prompt": 0.655,
+        "inst_expected": "vibes",
+        "inst_pred": "vibes",
+        "inst_exp_score": 0.4458,
+        "inst_match": true,
+        "lufs": -13.42,
+        "crest": 15.61,
+        "stereo": 0.365,
+        "hf_flat": 0.2126,
+        "air_pct": 0.654,
+        "voc_db": -58.5,
+        "voc_peak1s_db": -47.41,
+        "drums_db": -3.92,
+        "note_attack": 3.44,
+        "tonality": 1.0,
+        "stem_ok": true,
+        "detectors": {
+          "vocal_bleed": false,
+          "drums_fail": false,
+          "bass_smear": false,
+          "note_mush": false
+        },
+        "abc_chars": 1417,
+        "abc_ok": true,
+        "variety": 0.9,
+        "sec_evol": 0.405,
+        "loop_locked": false,
+        "rt": 2.41123
+      },
+      "trumpet01_muted_noir": {
+        "PQ": 8.032,
+        "CE": 7.931,
+        "PC": 5.454,
+        "CU": 8.126,
+        "clap_prompt": 0.688,
+        "inst_expected": "trumpet",
+        "inst_pred": "saxophone",
+        "inst_exp_score": 0.3315,
+        "inst_match": false,
+        "lufs": -16.76,
+        "crest": 17.57,
+        "stereo": 0.335,
+        "hf_flat": 0.1589,
+        "air_pct": 0.283,
+        "voc_db": -13.99,
+        "voc_peak1s_db": -3.24,
+        "drums_db": -3.18,
+        "note_attack": 2.99,
+        "tonality": 1.0,
+        "stem_ok": false,
+        "detectors": {
+          "vocal_bleed": true,
+          "drums_fail": false,
+          "bass_smear": true,
+          "note_mush": false
+        },
+        "abc_chars": 1392,
+        "abc_ok": true,
+        "variety": 0.852,
+        "sec_evol": 0.375,
+        "loop_locked": false,
+        "rt": 2.58604
+      },
+      "bass01_upright_pocket": {
+        "PQ": 8.28,
+        "CE": 7.972,
+        "PC": 5.91,
+        "CU": 8.17,
+        "clap_prompt": 0.6726,
+        "inst_expected": "bass",
+        "inst_pred": "saxophone",
+        "inst_exp_score": 0.2373,
+        "inst_match": false,
+        "lufs": -18.02,
+        "crest": 19.13,
+        "stereo": 0.345,
+        "hf_flat": 0.193,
+        "air_pct": 0.582,
+        "voc_db": -12.09,
+        "voc_peak1s_db": -3.0,
+        "drums_db": -2.98,
+        "note_attack": 2.96,
+        "tonality": 1.0,
+        "stem_ok": false,
+        "detectors": {
+          "vocal_bleed": true,
+          "drums_fail": false,
+          "bass_smear": false,
+          "note_mush": false
+        },
+        "abc_chars": 843,
+        "abc_ok": true,
+        "variety": 0.811,
+        "sec_evol": 0.417,
+        "loop_locked": false,
+        "rt": 2.908
+      },
+      "strings01_nujabes_cello": {
+        "PQ": 8.193,
+        "CE": 7.743,
+        "PC": 4.797,
+        "CU": 8.14,
+        "clap_prompt": 0.505,
+        "inst_expected": "strings",
+        "inst_pred": "vibes",
+        "inst_exp_score": 0.2298,
+        "inst_match": false,
+        "lufs": -17.14,
+        "crest": 20.06,
+        "stereo": 0.413,
+        "hf_flat": 0.3912,
+        "air_pct": 1.023,
+        "voc_db": -62.24,
+        "voc_peak1s_db": -54.56,
+        "drums_db": -3.78,
+        "note_attack": 3.29,
+        "tonality": 0.999,
+        "stem_ok": true,
+        "detectors": {
+          "vocal_bleed": false,
+          "drums_fail": false,
+          "bass_smear": false,
+          "note_mush": false
+        },
+        "abc_chars": 1556,
+        "abc_ok": true,
+        "variety": 0.576,
+        "sec_evol": 0.468,
+        "loop_locked": false,
+        "rt": 2.33698
+      },
+      "flute01_bossa_breeze": {
+        "PQ": 8.254,
+        "CE": 7.877,
+        "PC": 5.531,
+        "CU": 8.258,
+        "clap_prompt": 0.6443,
+        "inst_expected": "flute",
+        "inst_pred": "flute",
+        "inst_exp_score": 0.4661,
+        "inst_match": true,
+        "lufs": -15.01,
+        "crest": 16.82,
+        "stereo": 0.22,
+        "hf_flat": 0.2625,
+        "air_pct": 1.011,
+        "voc_db": -30.88,
+        "voc_peak1s_db": -17.03,
+        "drums_db": -5.37,
+        "note_attack": 2.88,
+        "tonality": 0.999,
+        "stem_ok": true,
+        "detectors": {
+          "vocal_bleed": false,
+          "drums_fail": false,
+          "bass_smear": false,
+          "note_mush": false
+        },
+        "abc_chars": 1613,
+        "abc_ok": true,
+        "variety": 0.639,
+        "sec_evol": 0.358,
+        "loop_locked": false,
+        "rt": 2.3287
+      },
+      "trance01_euphoric_inst": {
+        "PQ": 8.227,
+        "CE": 7.05,
+        "PC": 5.722,
+        "CU": 7.956,
+        "clap_prompt": 0.6363,
+        "inst_expected": "synth",
+        "inst_pred": "synth",
+        "inst_exp_score": 0.3913,
+        "inst_match": true,
+        "lufs": -17.6,
+        "crest": 15.93,
+        "stereo": 0.323,
+        "hf_flat": 0.2669,
+        "air_pct": 2.52,
+        "voc_db": -24.81,
+        "voc_peak1s_db": -8.85,
+        "drums_db": -2.46,
+        "note_attack": 6.28,
+        "tonality": 1.0,
+        "stem_ok": true,
+        "detectors": {
+          "vocal_bleed": false,
+          "drums_fail": false,
+          "bass_smear": false,
+          "note_mush": false
+        },
+        "abc_chars": 2023,
+        "abc_ok": true,
+        "variety": 0.825,
+        "sec_evol": 0.45,
+        "loop_locked": false,
+        "rt": 2.04147
+      }
+    },
+    "gate8_tail": {
+      "slug": "v20c_v17far_nar3840_088g",
+      "tail_pass": "15/15",
+      "n_tail_fail": 0,
+      "n_abc_runaway": 0,
+      "worst_tail_PQ": 7.345,
+      "worst_PQ_drop": 0.728,
+      "worst_tail_coh": 0.7282,
+      "mean_tail_coh": 0.9045
+    },
+    "gate8_tail_tracks": {
+      "bass01_upright_pocket": {
+        "dur_s": 58.0,
+        "abc_chars": 843,
+        "abc_runaway": false,
+        "body_PQ": 8.226,
+        "tail_min_PQ": 8.194,
+        "tail_PQ_drop": 0.032,
+        "body_CE": 7.931,
+        "tail_min_CE": 7.899,
+        "tail_CE_drop": 0.032,
+        "tail_coh_w3": 0.9208,
+        "tail_coh_w4": 0.8439,
+        "tail_coh_min": 0.8439,
+        "tail_hf_max": 0.2315,
+        "tail_mf_max": 0.0751,
+        "tail_rms_drop": -1.82,
+        "tail_min_lufs": -17.19,
+        "tail_stutter": 0.6907,
+        "tail_ok": true,
+        "fail_reasons": [],
+        "windows": {
+          "W1": {
+            "rms_db": -24.07,
+            "lufs": -20.22,
+            "hf_flat": 0.079,
+            "mid_flat": 0.0169,
+            "zcr": 0.0355,
+            "PQ": 8.16,
+            "CE": 7.836,
+            "CU": 8.001
+          },
+          "W2": {
+            "rms_db": -17.64,
+            "lufs": -16.06,
+            "hf_flat": 0.2219,
+            "mid_flat": 0.0709,
+            "zcr": 0.03,
+            "PQ": 8.293,
+            "CE": 8.025,
+            "CU": 8.241
+          },
+          "W3": {
+            "rms_db": -19.03,
+            "lufs": -17.19,
+            "hf_flat": 0.2315,
+            "mid_flat": 0.0701,
+            "zcr": 0.0314,
+            "PQ": 8.194,
+            "CE": 7.909,
+            "CU": 8.199
+          },
+          "W4": {
+            "rms_db": -18.78,
+            "lufs": -17.01,
+            "hf_flat": 0.1768,
+            "mid_flat": 0.0751,
+            "zcr": 0.0343,
+            "PQ": 8.278,
+            "CE": 7.899,
+            "CU": 8.154
+          }
+        }
+      },
+      "flute01_bossa_breeze": {
+        "dur_s": 58.0,
+        "abc_chars": 1613,
+        "abc_runaway": false,
+        "body_PQ": 8.239,
+        "tail_min_PQ": 8.172,
+        "tail_PQ_drop": 0.066,
+        "body_CE": 7.821,
+        "tail_min_CE": 7.878,
+        "tail_CE_drop": -0.058,
+        "tail_coh_w3": 0.9863,
+        "tail_coh_w4": 0.9354,
+        "tail_coh_min": 0.9354,
+        "tail_hf_max": 0.3784,
+        "tail_mf_max": 0.0414,
+        "tail_rms_drop": 1.37,
+        "tail_min_lufs": -15.77,
+        "tail_stutter": 0.6724,
+        "tail_ok": true,
+        "fail_reasons": [],
+        "windows": {
+          "W1": {
+            "rms_db": -15.84,
+            "lufs": -14.19,
+            "hf_flat": 0.3483,
+            "mid_flat": 0.031,
+            "zcr": 0.0343,
+            "PQ": 8.268,
+            "CE": 7.825,
+            "CU": 8.273
+          },
+          "W2": {
+            "rms_db": -16.39,
+            "lufs": -14.65,
+            "hf_flat": 0.3613,
+            "mid_flat": 0.0464,
+            "zcr": 0.0373,
+            "PQ": 8.209,
+            "CE": 7.816,
+            "CU": 8.251
+          },
+          "W3": {
+            "rms_db": -17.49,
+            "lufs": -15.77,
+            "hf_flat": 0.3784,
+            "mid_flat": 0.0394,
+            "zcr": 0.0364,
+            "PQ": 8.264,
+            "CE": 7.878,
+            "CU": 8.3
+          },
+          "W4": {
+            "rms_db": -17.39,
+            "lufs": -15.61,
+            "hf_flat": 0.3539,
+            "mid_flat": 0.0414,
+            "zcr": 0.0337,
+            "PQ": 8.172,
+            "CE": 8.056,
+            "CU": 8.252
+          }
+        }
+      },
+      "guitar01_warm_hollow": {
+        "dur_s": 58.0,
+        "abc_chars": 1002,
+        "abc_runaway": false,
+        "body_PQ": 7.618,
+        "tail_min_PQ": 7.65,
+        "tail_PQ_drop": -0.032,
+        "body_CE": 7.645,
+        "tail_min_CE": 7.546,
+        "tail_CE_drop": 0.099,
+        "tail_coh_w3": 0.9826,
+        "tail_coh_w4": 0.8993,
+        "tail_coh_min": 0.8993,
+        "tail_hf_max": 0.3464,
+        "tail_mf_max": 0.0963,
+        "tail_rms_drop": 0.85,
+        "tail_min_lufs": -15.75,
+        "tail_stutter": 0.5459,
+        "tail_ok": true,
+        "fail_reasons": [],
+        "windows": {
+          "W1": {
+            "rms_db": -17.36,
+            "lufs": -15.99,
+            "hf_flat": 0.2633,
+            "mid_flat": 0.0867,
+            "zcr": 0.0505,
+            "PQ": 7.552,
+            "CE": 7.647,
+            "CU": 7.989
+          },
+          "W2": {
+            "rms_db": -15.54,
+            "lufs": -14.47,
+            "hf_flat": 0.3309,
+            "mid_flat": 0.0753,
+            "zcr": 0.0711,
+            "PQ": 7.684,
+            "CE": 7.642,
+            "CU": 8.07
+          },
+          "W3": {
+            "rms_db": -17.2,
+            "lufs": -15.75,
+            "hf_flat": 0.3129,
+            "mid_flat": 0.0779,
+            "zcr": 0.0633,
+            "PQ": 7.65,
+            "CE": 7.546,
+            "CU": 7.955
+          },
+          "W4": {
+            "rms_db": -17.3,
+            "lufs": -15.49,
+            "hf_flat": 0.3464,
+            "mid_flat": 0.0963,
+            "zcr": 0.059,
+            "PQ": 7.822,
+            "CE": 7.863,
+            "CU": 8.053
+          }
+        }
+      },
+      "piano01_cafe_felt": {
+        "dur_s": 58.0,
+        "abc_chars": 1765,
+        "abc_runaway": false,
+        "body_PQ": 7.864,
+        "tail_min_PQ": 7.515,
+        "tail_PQ_drop": 0.349,
+        "body_CE": 7.913,
+        "tail_min_CE": 7.907,
+        "tail_CE_drop": 0.006,
+        "tail_coh_w3": 0.9714,
+        "tail_coh_w4": 0.9539,
+        "tail_coh_min": 0.9539,
+        "tail_hf_max": 0.2935,
+        "tail_mf_max": 0.0985,
+        "tail_rms_drop": 2.85,
+        "tail_min_lufs": -16.43,
+        "tail_stutter": 0.5173,
+        "tail_ok": true,
+        "fail_reasons": [],
+        "windows": {
+          "W1": {
+            "rms_db": -15.67,
+            "lufs": -14.14,
+            "hf_flat": 0.2551,
+            "mid_flat": 0.0734,
+            "zcr": 0.0404,
+            "PQ": 7.706,
+            "CE": 7.894,
+            "CU": 7.69
+          },
+          "W2": {
+            "rms_db": -15.06,
+            "lufs": -13.84,
+            "hf_flat": 0.2743,
+            "mid_flat": 0.077,
+            "zcr": 0.0376,
+            "PQ": 8.022,
+            "CE": 7.933,
+            "CU": 7.603
+          },
+          "W3": {
+            "rms_db": -16.15,
+            "lufs": -14.75,
+            "hf_flat": 0.2916,
+            "mid_flat": 0.0749,
+            "zcr": 0.0411,
+            "PQ": 7.935,
+            "CE": 8.043,
+            "CU": 7.796
+          },
+          "W4": {
+            "rms_db": -18.21,
+            "lufs": -16.43,
+            "hf_flat": 0.2935,
+            "mid_flat": 0.0985,
+            "zcr": 0.0476,
+            "PQ": 7.515,
+            "CE": 7.907,
+            "CU": 7.604
+          }
+        }
+      },
+      "rhodes01_rainy_night": {
+        "dur_s": 58.0,
+        "abc_chars": 979,
+        "abc_runaway": false,
+        "body_PQ": 8.073,
+        "tail_min_PQ": 7.345,
+        "tail_PQ_drop": 0.728,
+        "body_CE": 7.635,
+        "tail_min_CE": 7.089,
+        "tail_CE_drop": 0.545,
+        "tail_coh_w3": 0.9758,
+        "tail_coh_w4": 0.9375,
+        "tail_coh_min": 0.9375,
+        "tail_hf_max": 0.297,
+        "tail_mf_max": 0.0962,
+        "tail_rms_drop": 1.75,
+        "tail_min_lufs": -15.98,
+        "tail_stutter": 0.7568,
+        "tail_ok": true,
+        "fail_reasons": [],
+        "windows": {
+          "W1": {
+            "rms_db": -16.92,
+            "lufs": -14.57,
+            "hf_flat": 0.2644,
+            "mid_flat": 0.0775,
+            "zcr": 0.0426,
+            "PQ": 8.086,
+            "CE": 7.578,
+            "CU": 8.159
+          },
+          "W2": {
+            "rms_db": -15.93,
+            "lufs": -13.93,
+            "hf_flat": 0.259,
+            "mid_flat": 0.0789,
+            "zcr": 0.0296,
+            "PQ": 8.06,
+            "CE": 7.691,
+            "CU": 8.11
+          },
+          "W3": {
+            "rms_db": -18.18,
+            "lufs": -15.98,
+            "hf_flat": 0.297,
+            "mid_flat": 0.0962,
+            "zcr": 0.033,
+            "PQ": 7.345,
+            "CE": 7.089,
+            "CU": 7.627
+          },
+          "W4": {
+            "rms_db": -17.4,
+            "lufs": -14.76,
+            "hf_flat": 0.255,
+            "mid_flat": 0.0874,
+            "zcr": 0.0329,
+            "PQ": 7.735,
+            "CE": 7.54,
+            "CU": 8.01
+          }
+        }
+      },
+      "sax01_midnight_tenor": {
+        "dur_s": 58.0,
+        "abc_chars": 2022,
+        "abc_runaway": false,
+        "body_PQ": 8.281,
+        "tail_min_PQ": 8.145,
+        "tail_PQ_drop": 0.136,
+        "body_CE": 8.025,
+        "tail_min_CE": 7.9,
+        "tail_CE_drop": 0.125,
+        "tail_coh_w3": 0.9906,
+        "tail_coh_w4": 0.9706,
+        "tail_coh_min": 0.9706,
+        "tail_hf_max": 0.2439,
+        "tail_mf_max": 0.1196,
+        "tail_rms_drop": 1.42,
+        "tail_min_lufs": -15.32,
+        "tail_stutter": 0.5026,
+        "tail_ok": true,
+        "fail_reasons": [],
+        "windows": {
+          "W1": {
+            "rms_db": -15.84,
+            "lufs": -13.76,
+            "hf_flat": 0.2615,
+            "mid_flat": 0.0549,
+            "zcr": 0.0493,
+            "PQ": 8.334,
+            "CE": 8.065,
+            "CU": 8.24
+          },
+          "W2": {
+            "rms_db": -15.93,
+            "lufs": -13.72,
+            "hf_flat": 0.2664,
+            "mid_flat": 0.0549,
+            "zcr": 0.0532,
+            "PQ": 8.229,
+            "CE": 7.985,
+            "CU": 8.176
+          },
+          "W3": {
+            "rms_db": -16.51,
+            "lufs": -14.29,
+            "hf_flat": 0.2439,
+            "mid_flat": 0.0781,
+            "zcr": 0.0477,
+            "PQ": 8.145,
+            "CE": 7.9,
+            "CU": 8.114
+          },
+          "W4": {
+            "rms_db": -17.31,
+            "lufs": -15.32,
+            "hf_flat": 0.2013,
+            "mid_flat": 0.1196,
+            "zcr": 0.0459,
+            "PQ": 8.203,
+            "CE": 8.072,
+            "CU": 8.124
+          }
+        }
+      },
+      "sax02_rainy_alto": {
+        "dur_s": 58.0,
+        "abc_chars": 954,
+        "abc_runaway": false,
+        "body_PQ": 7.71,
+        "tail_min_PQ": 7.759,
+        "tail_PQ_drop": -0.049,
+        "body_CE": 8.101,
+        "tail_min_CE": 7.953,
+        "tail_CE_drop": 0.148,
+        "tail_coh_w3": 0.9769,
+        "tail_coh_w4": 0.9522,
+        "tail_coh_min": 0.9522,
+        "tail_hf_max": 0.3022,
+        "tail_mf_max": 0.1019,
+        "tail_rms_drop": 0.32,
+        "tail_min_lufs": -16.54,
+        "tail_stutter": 0.4558,
+        "tail_ok": true,
+        "fail_reasons": [],
+        "windows": {
+          "W1": {
+            "rms_db": -17.3,
+            "lufs": -16.46,
+            "hf_flat": 0.2284,
+            "mid_flat": 0.0874,
+            "zcr": 0.0274,
+            "PQ": 7.495,
+            "CE": 8.119,
+            "CU": 7.985
+          },
+          "W2": {
+            "rms_db": -17.45,
+            "lufs": -16.54,
+            "hf_flat": 0.292,
+            "mid_flat": 0.0866,
+            "zcr": 0.0294,
+            "PQ": 7.926,
+            "CE": 8.084,
+            "CU": 8.112
+          },
+          "W3": {
+            "rms_db": -17.69,
+            "lufs": -16.54,
+            "hf_flat": 0.2396,
+            "mid_flat": 0.1019,
+            "zcr": 0.0339,
+            "PQ": 7.759,
+            "CE": 8.127,
+            "CU": 8.083
+          },
+          "W4": {
+            "rms_db": -17.45,
+            "lufs": -16.12,
+            "hf_flat": 0.3022,
+            "mid_flat": 0.0981,
+            "zcr": 0.0566,
+            "PQ": 7.851,
+            "CE": 7.953,
+            "CU": 8.134
+          }
+        }
+      },
+      "sax03_velvet_soprano": {
+        "dur_s": 58.0,
+        "abc_chars": 890,
+        "abc_runaway": false,
+        "body_PQ": 8.224,
+        "tail_min_PQ": 8.272,
+        "tail_PQ_drop": -0.048,
+        "body_CE": 8.2,
+        "tail_min_CE": 8.118,
+        "tail_CE_drop": 0.082,
+        "tail_coh_w3": 0.9813,
+        "tail_coh_w4": 0.9682,
+        "tail_coh_min": 0.9682,
+        "tail_hf_max": 0.1867,
+        "tail_mf_max": 0.0798,
+        "tail_rms_drop": 1.49,
+        "tail_min_lufs": -15.59,
+        "tail_stutter": 0.5384,
+        "tail_ok": true,
+        "fail_reasons": [],
+        "windows": {
+          "W1": {
+            "rms_db": -16.03,
+            "lufs": -14.36,
+            "hf_flat": 0.1392,
+            "mid_flat": 0.093,
+            "zcr": 0.033,
+            "PQ": 8.371,
+            "CE": 8.239,
+            "CU": 8.238
+          },
+          "W2": {
+            "rms_db": -16.35,
+            "lufs": -14.72,
+            "hf_flat": 0.2481,
+            "mid_flat": 0.0613,
+            "zcr": 0.0293,
+            "PQ": 8.077,
+            "CE": 8.16,
+            "CU": 8.199
+          },
+          "W3": {
+            "rms_db": -16.73,
+            "lufs": -14.64,
+            "hf_flat": 0.1867,
+            "mid_flat": 0.0716,
+            "zcr": 0.0381,
+            "PQ": 8.322,
+            "CE": 8.118,
+            "CU": 8.263
+          },
+          "W4": {
+            "rms_db": -17.68,
+            "lufs": -15.59,
+            "hf_flat": 0.1783,
+            "mid_flat": 0.0798,
+            "zcr": 0.0407,
+            "PQ": 8.272,
+            "CE": 8.207,
+            "CU": 8.319
+          }
+        }
+      },
+      "strings01_nujabes_cello": {
+        "dur_s": 58.0,
+        "abc_chars": 1556,
+        "abc_runaway": false,
+        "body_PQ": 8.32,
+        "tail_min_PQ": 8.039,
+        "tail_PQ_drop": 0.281,
+        "body_CE": 7.765,
+        "tail_min_CE": 7.499,
+        "tail_CE_drop": 0.266,
+        "tail_coh_w3": 0.9297,
+        "tail_coh_w4": 0.7282,
+        "tail_coh_min": 0.7282,
+        "tail_hf_max": 0.3329,
+        "tail_mf_max": 0.0462,
+        "tail_rms_drop": -2.14,
+        "tail_min_lufs": -18.92,
+        "tail_stutter": 0.7407,
+        "tail_ok": true,
+        "fail_reasons": [],
+        "windows": {
+          "W1": {
+            "rms_db": -25.76,
+            "lufs": -22.78,
+            "hf_flat": 0.0103,
+            "mid_flat": 0.0144,
+            "zcr": 0.0143,
+            "PQ": 8.41,
+            "CE": 7.867,
+            "CU": 8.218
+          },
+          "W2": {
+            "rms_db": -24.09,
+            "lufs": -19.52,
+            "hf_flat": 0.1045,
+            "mid_flat": 0.0151,
+            "zcr": 0.0294,
+            "PQ": 8.231,
+            "CE": 7.663,
+            "CU": 8.093
+          },
+          "W3": {
+            "rms_db": -22.78,
+            "lufs": -18.92,
+            "hf_flat": 0.0617,
+            "mid_flat": 0.0089,
+            "zcr": 0.0195,
+            "PQ": 8.039,
+            "CE": 7.499,
+            "CU": 8.009
+          },
+          "W4": {
+            "rms_db": -14.88,
+            "lufs": -13.16,
+            "hf_flat": 0.3329,
+            "mid_flat": 0.0462,
+            "zcr": 0.048,
+            "PQ": 8.21,
+            "CE": 7.699,
+            "CU": 8.239
+          }
+        }
+      },
+      "trance01_euphoric_inst": {
+        "dur_s": 58.0,
+        "abc_chars": 2023,
+        "abc_runaway": false,
+        "body_PQ": 8.047,
+        "tail_min_PQ": 8.301,
+        "tail_PQ_drop": -0.254,
+        "body_CE": 6.877,
+        "tail_min_CE": 7.314,
+        "tail_CE_drop": -0.437,
+        "tail_coh_w3": 0.8065,
+        "tail_coh_w4": 0.7335,
+        "tail_coh_min": 0.7335,
+        "tail_hf_max": 0.2716,
+        "tail_mf_max": 0.0708,
+        "tail_rms_drop": -3.63,
+        "tail_min_lufs": -17.1,
+        "tail_stutter": 0.8414,
+        "tail_ok": true,
+        "fail_reasons": [],
+        "windows": {
+          "W1": {
+            "rms_db": -22.56,
+            "lufs": -18.68,
+            "hf_flat": 0.2603,
+            "mid_flat": 0.0454,
+            "zcr": 0.0743,
+            "PQ": 8.047,
+            "CE": 6.621,
+            "CU": 7.712
+          },
+          "W2": {
+            "rms_db": -20.29,
+            "lufs": -16.65,
+            "hf_flat": 0.2439,
+            "mid_flat": 0.0998,
+            "zcr": 0.0978,
+            "PQ": 8.047,
+            "CE": 7.133,
+            "CU": 7.809
+          },
+          "W3": {
+            "rms_db": -17.79,
+            "lufs": -17.1,
+            "hf_flat": 0.1674,
+            "mid_flat": 0.0485,
+            "zcr": 0.0124,
+            "PQ": 8.301,
+            "CE": 7.314,
+            "CU": 8.05
+          },
+          "W4": {
+            "rms_db": -17.29,
+            "lufs": -16.1,
+            "hf_flat": 0.2716,
+            "mid_flat": 0.0708,
+            "zcr": 0.0291,
+            "PQ": 8.489,
+            "CE": 7.812,
+            "CU": 8.242
+          }
+        }
+      },
+      "trumpet01_muted_noir": {
+        "dur_s": 58.0,
+        "abc_chars": 1392,
+        "abc_runaway": false,
+        "body_PQ": 7.979,
+        "tail_min_PQ": 7.796,
+        "tail_PQ_drop": 0.183,
+        "body_CE": 7.872,
+        "tail_min_CE": 7.53,
+        "tail_CE_drop": 0.342,
+        "tail_coh_w3": 0.9402,
+        "tail_coh_w4": 0.907,
+        "tail_coh_min": 0.907,
+        "tail_hf_max": 0.2359,
+        "tail_mf_max": 0.0807,
+        "tail_rms_drop": 0.57,
+        "tail_min_lufs": -16.84,
+        "tail_stutter": 0.6911,
+        "tail_ok": true,
+        "fail_reasons": [],
+        "windows": {
+          "W1": {
+            "rms_db": -18.48,
+            "lufs": -16.93,
+            "hf_flat": 0.2497,
+            "mid_flat": 0.1063,
+            "zcr": 0.0291,
+            "PQ": 7.958,
+            "CE": 7.941,
+            "CU": 8.138
+          },
+          "W2": {
+            "rms_db": -18.38,
+            "lufs": -16.7,
+            "hf_flat": 0.29,
+            "mid_flat": 0.093,
+            "zcr": 0.0216,
+            "PQ": 8.0,
+            "CE": 7.803,
+            "CU": 8.127
+          },
+          "W3": {
+            "rms_db": -19.0,
+            "lufs": -16.84,
+            "hf_flat": 0.2166,
+            "mid_flat": 0.0807,
+            "zcr": 0.0521,
+            "PQ": 7.817,
+            "CE": 7.53,
+            "CU": 8.004
+          },
+          "W4": {
+            "rms_db": -18.14,
+            "lufs": -15.89,
+            "hf_flat": 0.2359,
+            "mid_flat": 0.0468,
+            "zcr": 0.0246,
+            "PQ": 7.796,
+            "CE": 7.774,
+            "CU": 7.991
+          }
+        }
+      },
+      "vibes01_midnight_lounge": {
+        "dur_s": 58.0,
+        "abc_chars": 1417,
+        "abc_runaway": false,
+        "body_PQ": 8.231,
+        "tail_min_PQ": 8.022,
+        "tail_PQ_drop": 0.209,
+        "body_CE": 7.854,
+        "tail_min_CE": 7.731,
+        "tail_CE_drop": 0.123,
+        "tail_coh_w3": 0.981,
+        "tail_coh_w4": 0.9192,
+        "tail_coh_min": 0.9192,
+        "tail_hf_max": 0.2832,
+        "tail_mf_max": 0.0955,
+        "tail_rms_drop": 2.16,
+        "tail_min_lufs": -14.82,
+        "tail_stutter": 0.5385,
+        "tail_ok": true,
+        "fail_reasons": [],
+        "windows": {
+          "W1": {
+            "rms_db": -14.51,
+            "lufs": -12.4,
+            "hf_flat": 0.2698,
+            "mid_flat": 0.0806,
+            "zcr": 0.0304,
+            "PQ": 8.211,
+            "CE": 7.763,
+            "CU": 8.237
+          },
+          "W2": {
+            "rms_db": -14.1,
+            "lufs": -11.92,
+            "hf_flat": 0.2208,
+            "mid_flat": 0.0955,
+            "zcr": 0.0257,
+            "PQ": 8.251,
+            "CE": 7.946,
+            "CU": 8.256
+          },
+          "W3": {
+            "rms_db": -15.03,
+            "lufs": -13.51,
+            "hf_flat": 0.2667,
+            "mid_flat": 0.0955,
+            "zcr": 0.0322,
+            "PQ": 8.186,
+            "CE": 7.785,
+            "CU": 8.22
+          },
+          "W4": {
+            "rms_db": -16.46,
+            "lufs": -14.82,
+            "hf_flat": 0.2832,
+            "mid_flat": 0.0673,
+            "zcr": 0.0233,
+            "PQ": 8.022,
+            "CE": 7.731,
+            "CU": 7.986
+          }
+        }
+      },
+      "compare_sax01": {
+        "dur_s": 58.0,
+        "abc_chars": 2022,
+        "abc_runaway": false,
+        "body_PQ": 8.281,
+        "tail_min_PQ": 8.145,
+        "tail_PQ_drop": 0.136,
+        "body_CE": 8.025,
+        "tail_min_CE": 7.9,
+        "tail_CE_drop": 0.125,
+        "tail_coh_w3": 0.9905,
+        "tail_coh_w4": 0.9706,
+        "tail_coh_min": 0.9706,
+        "tail_hf_max": 0.2439,
+        "tail_mf_max": 0.1196,
+        "tail_rms_drop": 1.42,
+        "tail_min_lufs": -15.32,
+        "tail_stutter": 0.5026,
+        "tail_ok": true,
+        "fail_reasons": [],
+        "windows": {
+          "W1": {
+            "rms_db": -15.84,
+            "lufs": -13.76,
+            "hf_flat": 0.2615,
+            "mid_flat": 0.0549,
+            "zcr": 0.0493,
+            "PQ": 8.334,
+            "CE": 8.065,
+            "CU": 8.24
+          },
+          "W2": {
+            "rms_db": -15.93,
+            "lufs": -13.72,
+            "hf_flat": 0.2664,
+            "mid_flat": 0.0549,
+            "zcr": 0.0532,
+            "PQ": 8.229,
+            "CE": 7.985,
+            "CU": 8.176
+          },
+          "W3": {
+            "rms_db": -16.51,
+            "lufs": -14.29,
+            "hf_flat": 0.2439,
+            "mid_flat": 0.0781,
+            "zcr": 0.0477,
+            "PQ": 8.145,
+            "CE": 7.9,
+            "CU": 8.114
+          },
+          "W4": {
+            "rms_db": -17.31,
+            "lufs": -15.32,
+            "hf_flat": 0.2013,
+            "mid_flat": 0.1196,
+            "zcr": 0.0459,
+            "PQ": 8.203,
+            "CE": 8.072,
+            "CU": 8.123
+          }
+        }
+      },
+      "compare_sax02": {
+        "dur_s": 58.0,
+        "abc_chars": 954,
+        "abc_runaway": false,
+        "body_PQ": 7.71,
+        "tail_min_PQ": 7.759,
+        "tail_PQ_drop": -0.049,
+        "body_CE": 8.101,
+        "tail_min_CE": 7.953,
+        "tail_CE_drop": 0.148,
+        "tail_coh_w3": 0.9769,
+        "tail_coh_w4": 0.9523,
+        "tail_coh_min": 0.9523,
+        "tail_hf_max": 0.3022,
+        "tail_mf_max": 0.1019,
+        "tail_rms_drop": 0.3,
+        "tail_min_lufs": -16.54,
+        "tail_stutter": 0.4558,
+        "tail_ok": true,
+        "fail_reasons": [],
+        "windows": {
+          "W1": {
+            "rms_db": -17.3,
+            "lufs": -16.46,
+            "hf_flat": 0.2284,
+            "mid_flat": 0.0874,
+            "zcr": 0.0274,
+            "PQ": 7.495,
+            "CE": 8.119,
+            "CU": 7.985
+          },
+          "W2": {
+            "rms_db": -17.45,
+            "lufs": -16.54,
+            "hf_flat": 0.292,
+            "mid_flat": 0.0866,
+            "zcr": 0.0294,
+            "PQ": 7.926,
+            "CE": 8.084,
+            "CU": 8.112
+          },
+          "W3": {
+            "rms_db": -17.68,
+            "lufs": -16.54,
+            "hf_flat": 0.2396,
+            "mid_flat": 0.1019,
+            "zcr": 0.0339,
+            "PQ": 7.759,
+            "CE": 8.127,
+            "CU": 8.083
+          },
+          "W4": {
+            "rms_db": -17.45,
+            "lufs": -16.12,
+            "hf_flat": 0.3022,
+            "mid_flat": 0.0981,
+            "zcr": 0.0566,
+            "PQ": 7.85,
+            "CE": 7.953,
+            "CU": 8.134
+          }
+        }
+      },
+      "compare_trance01": {
+        "dur_s": 58.0,
+        "abc_chars": 1736,
+        "abc_runaway": false,
+        "body_PQ": 7.789,
+        "tail_min_PQ": 7.631,
+        "tail_PQ_drop": 0.158,
+        "body_CE": 6.637,
+        "tail_min_CE": 6.604,
+        "tail_CE_drop": 0.033,
+        "tail_coh_w3": 0.9804,
+        "tail_coh_w4": 0.8958,
+        "tail_coh_min": 0.8958,
+        "tail_hf_max": 0.3248,
+        "tail_mf_max": 0.1038,
+        "tail_rms_drop": -1.43,
+        "tail_min_lufs": -13.04,
+        "tail_stutter": 0.6312,
+        "tail_ok": true,
+        "fail_reasons": [],
+        "windows": {
+          "W1": {
+            "rms_db": -18.4,
+            "lufs": -15.25,
+            "hf_flat": 0.295,
+            "mid_flat": 0.0666,
+            "zcr": 0.0684,
+            "PQ": 7.947,
+            "CE": 6.83,
+            "CU": 7.734
+          },
+          "W2": {
+            "rms_db": -17.91,
+            "lufs": -13.6,
+            "hf_flat": 0.3625,
+            "mid_flat": 0.0695,
+            "zcr": 0.1338,
+            "PQ": 7.631,
+            "CE": 6.444,
+            "CU": 7.477
+          },
+          "W3": {
+            "rms_db": -16.73,
+            "lufs": -13.04,
+            "hf_flat": 0.3248,
+            "mid_flat": 0.0738,
+            "zcr": 0.135,
+            "PQ": 7.631,
+            "CE": 6.604,
+            "CU": 7.627
+          },
+          "W4": {
+            "rms_db": -13.57,
+            "lufs": -11.91,
+            "hf_flat": 0.2546,
+            "mid_flat": 0.1038,
+            "zcr": 0.0959,
+            "PQ": 8.283,
+            "CE": 7.506,
+            "CU": 8.209
+          }
+        }
+      }
+    },
+    "gate9_crisp_isolation": {
+      "all_tracks": {
+        "W1": {
+          "mud": 0.3441,
+          "hi": 0.0465,
+          "air": 0.0181,
+          "dyn_db": 10.2943,
+          "drone": 0.3543,
+          "flux": 0.0347,
+          "stereo": 0.2142
+        },
+        "W2": {
+          "mud": 0.3165,
+          "hi": 0.0571,
+          "air": 0.03,
+          "dyn_db": 10.0466,
+          "drone": 0.3604,
+          "flux": 0.0417,
+          "stereo": 0.204
+        },
+        "W3": {
+          "mud": 0.3261,
+          "hi": 0.0555,
+          "air": 0.0297,
+          "dyn_db": 10.712,
+          "drone": 0.324,
+          "flux": 0.0391,
+          "stereo": 0.1689
+        },
+        "W4": {
+          "mud": 0.3063,
+          "hi": 0.054,
+          "air": 0.0266,
+          "dyn_db": 10.8809,
+          "drone": 0.3382,
+          "flux": 0.0441,
+          "stereo": 0.1221
+        }
+      },
+      "compare_4inst": {
+        "W1": {
+          "mud": 0.3481,
+          "hi": 0.0472,
+          "air": 0.02,
+          "dyn_db": 9.4844,
+          "drone": 0.415,
+          "flux": 0.0428,
+          "stereo": 0.1795
+        },
+        "W2": {
+          "mud": 0.3418,
+          "hi": 0.0747,
+          "air": 0.0442,
+          "dyn_db": 9.1862,
+          "drone": 0.4264,
+          "flux": 0.0507,
+          "stereo": 0.1824
+        },
+        "W3": {
+          "mud": 0.3368,
+          "hi": 0.0825,
+          "air": 0.0526,
+          "dyn_db": 9.096,
+          "drone": 0.4129,
+          "flux": 0.0552,
+          "stereo": 0.1847
+        },
+        "W4": {
+          "mud": 0.2922,
+          "hi": 0.0625,
+          "air": 0.0338,
+          "dyn_db": 9.4927,
+          "drone": 0.3784,
+          "flux": 0.0565,
+          "stereo": 0.1005
+        }
+      },
+      "paired6_isolation": {
+        "trough_leak_db": 0.209,
+        "dMud_pct": -0.15,
+        "dHi_pct": 0.87,
+        "dFlux_pct": 1.57
+      }
+    }
+  },
+  "gate8": {
+    "slug": "v20c_v17far_nar3840_088g",
+    "tail_pass": "15/15",
+    "n_tail_fail": 0,
+    "n_abc_runaway": 0,
+    "worst_tail_PQ": 7.345,
+    "worst_PQ_drop": 0.728,
+    "worst_tail_coh": 0.7282,
+    "mean_tail_coh": 0.9045,
+    "tracks": {
+      "bass01_upright_pocket": {
+        "dur_s": 58.0,
+        "abc_chars": 843,
+        "abc_runaway": false,
+        "body_PQ": 8.226,
+        "tail_min_PQ": 8.194,
+        "tail_PQ_drop": 0.032,
+        "body_CE": 7.931,
+        "tail_min_CE": 7.899,
+        "tail_CE_drop": 0.032,
+        "tail_coh_w3": 0.9208,
+        "tail_coh_w4": 0.8439,
+        "tail_coh_min": 0.8439,
+        "tail_hf_max": 0.2315,
+        "tail_mf_max": 0.0751,
+        "tail_rms_drop": -1.82,
+        "tail_min_lufs": -17.19,
+        "tail_stutter": 0.6907,
+        "tail_ok": true,
+        "fail_reasons": [],
+        "windows": {
+          "W1": {
+            "rms_db": -24.07,
+            "lufs": -20.22,
+            "hf_flat": 0.079,
+            "mid_flat": 0.0169,
+            "zcr": 0.0355,
+            "PQ": 8.16,
+            "CE": 7.836,
+            "CU": 8.001
+          },
+          "W2": {
+            "rms_db": -17.64,
+            "lufs": -16.06,
+            "hf_flat": 0.2219,
+            "mid_flat": 0.0709,
+            "zcr": 0.03,
+            "PQ": 8.293,
+            "CE": 8.025,
+            "CU": 8.241
+          },
+          "W3": {
+            "rms_db": -19.03,
+            "lufs": -17.19,
+            "hf_flat": 0.2315,
+            "mid_flat": 0.0701,
+            "zcr": 0.0314,
+            "PQ": 8.194,
+            "CE": 7.909,
+            "CU": 8.199
+          },
+          "W4": {
+            "rms_db": -18.78,
+            "lufs": -17.01,
+            "hf_flat": 0.1768,
+            "mid_flat": 0.0751,
+            "zcr": 0.0343,
+            "PQ": 8.278,
+            "CE": 7.899,
+            "CU": 8.154
+          }
+        }
+      },
+      "flute01_bossa_breeze": {
+        "dur_s": 58.0,
+        "abc_chars": 1613,
+        "abc_runaway": false,
+        "body_PQ": 8.239,
+        "tail_min_PQ": 8.172,
+        "tail_PQ_drop": 0.066,
+        "body_CE": 7.821,
+        "tail_min_CE": 7.878,
+        "tail_CE_drop": -0.058,
+        "tail_coh_w3": 0.9863,
+        "tail_coh_w4": 0.9354,
+        "tail_coh_min": 0.9354,
+        "tail_hf_max": 0.3784,
+        "tail_mf_max": 0.0414,
+        "tail_rms_drop": 1.37,
+        "tail_min_lufs": -15.77,
+        "tail_stutter": 0.6724,
+        "tail_ok": true,
+        "fail_reasons": [],
+        "windows": {
+          "W1": {
+            "rms_db": -15.84,
+            "lufs": -14.19,
+            "hf_flat": 0.3483,
+            "mid_flat": 0.031,
+            "zcr": 0.0343,
+            "PQ": 8.268,
+            "CE": 7.825,
+            "CU": 8.273
+          },
+          "W2": {
+            "rms_db": -16.39,
+            "lufs": -14.65,
+            "hf_flat": 0.3613,
+            "mid_flat": 0.0464,
+            "zcr": 0.0373,
+            "PQ": 8.209,
+            "CE": 7.816,
+            "CU": 8.251
+          },
+          "W3": {
+            "rms_db": -17.49,
+            "lufs": -15.77,
+            "hf_flat": 0.3784,
+            "mid_flat": 0.0394,
+            "zcr": 0.0364,
+            "PQ": 8.264,
+            "CE": 7.878,
+            "CU": 8.3
+          },
+          "W4": {
+            "rms_db": -17.39,
+            "lufs": -15.61,
+            "hf_flat": 0.3539,
+            "mid_flat": 0.0414,
+            "zcr": 0.0337,
+            "PQ": 8.172,
+            "CE": 8.056,
+            "CU": 8.252
+          }
+        }
+      },
+      "guitar01_warm_hollow": {
+        "dur_s": 58.0,
+        "abc_chars": 1002,
+        "abc_runaway": false,
+        "body_PQ": 7.618,
+        "tail_min_PQ": 7.65,
+        "tail_PQ_drop": -0.032,
+        "body_CE": 7.645,
+        "tail_min_CE": 7.546,
+        "tail_CE_drop": 0.099,
+        "tail_coh_w3": 0.9826,
+        "tail_coh_w4": 0.8993,
+        "tail_coh_min": 0.8993,
+        "tail_hf_max": 0.3464,
+        "tail_mf_max": 0.0963,
+        "tail_rms_drop": 0.85,
+        "tail_min_lufs": -15.75,
+        "tail_stutter": 0.5459,
+        "tail_ok": true,
+        "fail_reasons": [],
+        "windows": {
+          "W1": {
+            "rms_db": -17.36,
+            "lufs": -15.99,
+            "hf_flat": 0.2633,
+            "mid_flat": 0.0867,
+            "zcr": 0.0505,
+            "PQ": 7.552,
+            "CE": 7.647,
+            "CU": 7.989
+          },
+          "W2": {
+            "rms_db": -15.54,
+            "lufs": -14.47,
+            "hf_flat": 0.3309,
+            "mid_flat": 0.0753,
+            "zcr": 0.0711,
+            "PQ": 7.684,
+            "CE": 7.642,
+            "CU": 8.07
+          },
+          "W3": {
+            "rms_db": -17.2,
+            "lufs": -15.75,
+            "hf_flat": 0.3129,
+            "mid_flat": 0.0779,
+            "zcr": 0.0633,
+            "PQ": 7.65,
+            "CE": 7.546,
+            "CU": 7.955
+          },
+          "W4": {
+            "rms_db": -17.3,
+            "lufs": -15.49,
+            "hf_flat": 0.3464,
+            "mid_flat": 0.0963,
+            "zcr": 0.059,
+            "PQ": 7.822,
+            "CE": 7.863,
+            "CU": 8.053
+          }
+        }
+      },
+      "piano01_cafe_felt": {
+        "dur_s": 58.0,
+        "abc_chars": 1765,
+        "abc_runaway": false,
+        "body_PQ": 7.864,
+        "tail_min_PQ": 7.515,
+        "tail_PQ_drop": 0.349,
+        "body_CE": 7.913,
+        "tail_min_CE": 7.907,
+        "tail_CE_drop": 0.006,
+        "tail_coh_w3": 0.9714,
+        "tail_coh_w4": 0.9539,
+        "tail_coh_min": 0.9539,
+        "tail_hf_max": 0.2935,
+        "tail_mf_max": 0.0985,
+        "tail_rms_drop": 2.85,
+        "tail_min_lufs": -16.43,
+        "tail_stutter": 0.5173,
+        "tail_ok": true,
+        "fail_reasons": [],
+        "windows": {
+          "W1": {
+            "rms_db": -15.67,
+            "lufs": -14.14,
+            "hf_flat": 0.2551,
+            "mid_flat": 0.0734,
+            "zcr": 0.0404,
+            "PQ": 7.706,
+            "CE": 7.894,
+            "CU": 7.69
+          },
+          "W2": {
+            "rms_db": -15.06,
+            "lufs": -13.84,
+            "hf_flat": 0.2743,
+            "mid_flat": 0.077,
+            "zcr": 0.0376,
+            "PQ": 8.022,
+            "CE": 7.933,
+            "CU": 7.603
+          },
+          "W3": {
+            "rms_db": -16.15,
+            "lufs": -14.75,
+            "hf_flat": 0.2916,
+            "mid_flat": 0.0749,
+            "zcr": 0.0411,
+            "PQ": 7.935,
+            "CE": 8.043,
+            "CU": 7.796
+          },
+          "W4": {
+            "rms_db": -18.21,
+            "lufs": -16.43,
+            "hf_flat": 0.2935,
+            "mid_flat": 0.0985,
+            "zcr": 0.0476,
+            "PQ": 7.515,
+            "CE": 7.907,
+            "CU": 7.604
+          }
+        }
+      },
+      "rhodes01_rainy_night": {
+        "dur_s": 58.0,
+        "abc_chars": 979,
+        "abc_runaway": false,
+        "body_PQ": 8.073,
+        "tail_min_PQ": 7.345,
+        "tail_PQ_drop": 0.728,
+        "body_CE": 7.635,
+        "tail_min_CE": 7.089,
+        "tail_CE_drop": 0.545,
+        "tail_coh_w3": 0.9758,
+        "tail_coh_w4": 0.9375,
+        "tail_coh_min": 0.9375,
+        "tail_hf_max": 0.297,
+        "tail_mf_max": 0.0962,
+        "tail_rms_drop": 1.75,
+        "tail_min_lufs": -15.98,
+        "tail_stutter": 0.7568,
+        "tail_ok": true,
+        "fail_reasons": [],
+        "windows": {
+          "W1": {
+            "rms_db": -16.92,
+            "lufs": -14.57,
+            "hf_flat": 0.2644,
+            "mid_flat": 0.0775,
+            "zcr": 0.0426,
+            "PQ": 8.086,
+            "CE": 7.578,
+            "CU": 8.159
+          },
+          "W2": {
+            "rms_db": -15.93,
+            "lufs": -13.93,
+            "hf_flat": 0.259,
+            "mid_flat": 0.0789,
+            "zcr": 0.0296,
+            "PQ": 8.06,
+            "CE": 7.691,
+            "CU": 8.11
+          },
+          "W3": {
+            "rms_db": -18.18,
+            "lufs": -15.98,
+            "hf_flat": 0.297,
+            "mid_flat": 0.0962,
+            "zcr": 0.033,
+            "PQ": 7.345,
+            "CE": 7.089,
+            "CU": 7.627
+          },
+          "W4": {
+            "rms_db": -17.4,
+            "lufs": -14.76,
+            "hf_flat": 0.255,
+            "mid_flat": 0.0874,
+            "zcr": 0.0329,
+            "PQ": 7.735,
+            "CE": 7.54,
+            "CU": 8.01
+          }
+        }
+      },
+      "sax01_midnight_tenor": {
+        "dur_s": 58.0,
+        "abc_chars": 2022,
+        "abc_runaway": false,
+        "body_PQ": 8.281,
+        "tail_min_PQ": 8.145,
+        "tail_PQ_drop": 0.136,
+        "body_CE": 8.025,
+        "tail_min_CE": 7.9,
+        "tail_CE_drop": 0.125,
+        "tail_coh_w3": 0.9906,
+        "tail_coh_w4": 0.9706,
+        "tail_coh_min": 0.9706,
+        "tail_hf_max": 0.2439,
+        "tail_mf_max": 0.1196,
+        "tail_rms_drop": 1.42,
+        "tail_min_lufs": -15.32,
+        "tail_stutter": 0.5026,
+        "tail_ok": true,
+        "fail_reasons": [],
+        "windows": {
+          "W1": {
+            "rms_db": -15.84,
+            "lufs": -13.76,
+            "hf_flat": 0.2615,
+            "mid_flat": 0.0549,
+            "zcr": 0.0493,
+            "PQ": 8.334,
+            "CE": 8.065,
+            "CU": 8.24
+          },
+          "W2": {
+            "rms_db": -15.93,
+            "lufs": -13.72,
+            "hf_flat": 0.2664,
+            "mid_flat": 0.0549,
+            "zcr": 0.0532,
+            "PQ": 8.229,
+            "CE": 7.985,
+            "CU": 8.176
+          },
+          "W3": {
+            "rms_db": -16.51,
+            "lufs": -14.29,
+            "hf_flat": 0.2439,
+            "mid_flat": 0.0781,
+            "zcr": 0.0477,
+            "PQ": 8.145,
+            "CE": 7.9,
+            "CU": 8.114
+          },
+          "W4": {
+            "rms_db": -17.31,
+            "lufs": -15.32,
+            "hf_flat": 0.2013,
+            "mid_flat": 0.1196,
+            "zcr": 0.0459,
+            "PQ": 8.203,
+            "CE": 8.072,
+            "CU": 8.124
+          }
+        }
+      },
+      "sax02_rainy_alto": {
+        "dur_s": 58.0,
+        "abc_chars": 954,
+        "abc_runaway": false,
+        "body_PQ": 7.71,
+        "tail_min_PQ": 7.759,
+        "tail_PQ_drop": -0.049,
+        "body_CE": 8.101,
+        "tail_min_CE": 7.953,
+        "tail_CE_drop": 0.148,
+        "tail_coh_w3": 0.9769,
+        "tail_coh_w4": 0.9522,
+        "tail_coh_min": 0.9522,
+        "tail_hf_max": 0.3022,
+        "tail_mf_max": 0.1019,
+        "tail_rms_drop": 0.32,
+        "tail_min_lufs": -16.54,
+        "tail_stutter": 0.4558,
+        "tail_ok": true,
+        "fail_reasons": [],
+        "windows": {
+          "W1": {
+            "rms_db": -17.3,
+            "lufs": -16.46,
+            "hf_flat": 0.2284,
+            "mid_flat": 0.0874,
+            "zcr": 0.0274,
+            "PQ": 7.495,
+            "CE": 8.119,
+            "CU": 7.985
+          },
+          "W2": {
+            "rms_db": -17.45,
+            "lufs": -16.54,
+            "hf_flat": 0.292,
+            "mid_flat": 0.0866,
+            "zcr": 0.0294,
+            "PQ": 7.926,
+            "CE": 8.084,
+            "CU": 8.112
+          },
+          "W3": {
+            "rms_db": -17.69,
+            "lufs": -16.54,
+            "hf_flat": 0.2396,
+            "mid_flat": 0.1019,
+            "zcr": 0.0339,
+            "PQ": 7.759,
+            "CE": 8.127,
+            "CU": 8.083
+          },
+          "W4": {
+            "rms_db": -17.45,
+            "lufs": -16.12,
+            "hf_flat": 0.3022,
+            "mid_flat": 0.0981,
+            "zcr": 0.0566,
+            "PQ": 7.851,
+            "CE": 7.953,
+            "CU": 8.134
+          }
+        }
+      },
+      "sax03_velvet_soprano": {
+        "dur_s": 58.0,
+        "abc_chars": 890,
+        "abc_runaway": false,
+        "body_PQ": 8.224,
+        "tail_min_PQ": 8.272,
+        "tail_PQ_drop": -0.048,
+        "body_CE": 8.2,
+        "tail_min_CE": 8.118,
+        "tail_CE_drop": 0.082,
+        "tail_coh_w3": 0.9813,
+        "tail_coh_w4": 0.9682,
+        "tail_coh_min": 0.9682,
+        "tail_hf_max": 0.1867,
+        "tail_mf_max": 0.0798,
+        "tail_rms_drop": 1.49,
+        "tail_min_lufs": -15.59,
+        "tail_stutter": 0.5384,
+        "tail_ok": true,
+        "fail_reasons": [],
+        "windows": {
+          "W1": {
+            "rms_db": -16.03,
+            "lufs": -14.36,
+            "hf_flat": 0.1392,
+            "mid_flat": 0.093,
+            "zcr": 0.033,
+            "PQ": 8.371,
+            "CE": 8.239,
+            "CU": 8.238
+          },
+          "W2": {
+            "rms_db": -16.35,
+            "lufs": -14.72,
+            "hf_flat": 0.2481,
+            "mid_flat": 0.0613,
+            "zcr": 0.0293,
+            "PQ": 8.077,
+            "CE": 8.16,
+            "CU": 8.199
+          },
+          "W3": {
+            "rms_db": -16.73,
+            "lufs": -14.64,
+            "hf_flat": 0.1867,
+            "mid_flat": 0.0716,
+            "zcr": 0.0381,
+            "PQ": 8.322,
+            "CE": 8.118,
+            "CU": 8.263
+          },
+          "W4": {
+            "rms_db": -17.68,
+            "lufs": -15.59,
+            "hf_flat": 0.1783,
+            "mid_flat": 0.0798,
+            "zcr": 0.0407,
+            "PQ": 8.272,
+            "CE": 8.207,
+            "CU": 8.319
+          }
+        }
+      },
+      "strings01_nujabes_cello": {
+        "dur_s": 58.0,
+        "abc_chars": 1556,
+        "abc_runaway": false,
+        "body_PQ": 8.32,
+        "tail_min_PQ": 8.039,
+        "tail_PQ_drop": 0.281,
+        "body_CE": 7.765,
+        "tail_min_CE": 7.499,
+        "tail_CE_drop": 0.266,
+        "tail_coh_w3": 0.9297,
+        "tail_coh_w4": 0.7282,
+        "tail_coh_min": 0.7282,
+        "tail_hf_max": 0.3329,
+        "tail_mf_max": 0.0462,
+        "tail_rms_drop": -2.14,
+        "tail_min_lufs": -18.92,
+        "tail_stutter": 0.7407,
+        "tail_ok": true,
+        "fail_reasons": [],
+        "windows": {
+          "W1": {
+            "rms_db": -25.76,
+            "lufs": -22.78,
+            "hf_flat": 0.0103,
+            "mid_flat": 0.0144,
+            "zcr": 0.0143,
+            "PQ": 8.41,
+            "CE": 7.867,
+            "CU": 8.218
+          },
+          "W2": {
+            "rms_db": -24.09,
+            "lufs": -19.52,
+            "hf_flat": 0.1045,
+            "mid_flat": 0.0151,
+            "zcr": 0.0294,
+            "PQ": 8.231,
+            "CE": 7.663,
+            "CU": 8.093
+          },
+          "W3": {
+            "rms_db": -22.78,
+            "lufs": -18.92,
+            "hf_flat": 0.0617,
+            "mid_flat": 0.0089,
+            "zcr": 0.0195,
+            "PQ": 8.039,
+            "CE": 7.499,
+            "CU": 8.009
+          },
+          "W4": {
+            "rms_db": -14.88,
+            "lufs": -13.16,
+            "hf_flat": 0.3329,
+            "mid_flat": 0.0462,
+            "zcr": 0.048,
+            "PQ": 8.21,
+            "CE": 7.699,
+            "CU": 8.239
+          }
+        }
+      },
+      "trance01_euphoric_inst": {
+        "dur_s": 58.0,
+        "abc_chars": 2023,
+        "abc_runaway": false,
+        "body_PQ": 8.047,
+        "tail_min_PQ": 8.301,
+        "tail_PQ_drop": -0.254,
+        "body_CE": 6.877,
+        "tail_min_CE": 7.314,
+        "tail_CE_drop": -0.437,
+        "tail_coh_w3": 0.8065,
+        "tail_coh_w4": 0.7335,
+        "tail_coh_min": 0.7335,
+        "tail_hf_max": 0.2716,
+        "tail_mf_max": 0.0708,
+        "tail_rms_drop": -3.63,
+        "tail_min_lufs": -17.1,
+        "tail_stutter": 0.8414,
+        "tail_ok": true,
+        "fail_reasons": [],
+        "windows": {
+          "W1": {
+            "rms_db": -22.56,
+            "lufs": -18.68,
+            "hf_flat": 0.2603,
+            "mid_flat": 0.0454,
+            "zcr": 0.0743,
+            "PQ": 8.047,
+            "CE": 6.621,
+            "CU": 7.712
+          },
+          "W2": {
+            "rms_db": -20.29,
+            "lufs": -16.65,
+            "hf_flat": 0.2439,
+            "mid_flat": 0.0998,
+            "zcr": 0.0978,
+            "PQ": 8.047,
+            "CE": 7.133,
+            "CU": 7.809
+          },
+          "W3": {
+            "rms_db": -17.79,
+            "lufs": -17.1,
+            "hf_flat": 0.1674,
+            "mid_flat": 0.0485,
+            "zcr": 0.0124,
+            "PQ": 8.301,
+            "CE": 7.314,
+            "CU": 8.05
+          },
+          "W4": {
+            "rms_db": -17.29,
+            "lufs": -16.1,
+            "hf_flat": 0.2716,
+            "mid_flat": 0.0708,
+            "zcr": 0.0291,
+            "PQ": 8.489,
+            "CE": 7.812,
+            "CU": 8.242
+          }
+        }
+      },
+      "trumpet01_muted_noir": {
+        "dur_s": 58.0,
+        "abc_chars": 1392,
+        "abc_runaway": false,
+        "body_PQ": 7.979,
+        "tail_min_PQ": 7.796,
+        "tail_PQ_drop": 0.183,
+        "body_CE": 7.872,
+        "tail_min_CE": 7.53,
+        "tail_CE_drop": 0.342,
+        "tail_coh_w3": 0.9402,
+        "tail_coh_w4": 0.907,
+        "tail_coh_min": 0.907,
+        "tail_hf_max": 0.2359,
+        "tail_mf_max": 0.0807,
+        "tail_rms_drop": 0.57,
+        "tail_min_lufs": -16.84,
+        "tail_stutter": 0.6911,
+        "tail_ok": true,
+        "fail_reasons": [],
+        "windows": {
+          "W1": {
+            "rms_db": -18.48,
+            "lufs": -16.93,
+            "hf_flat": 0.2497,
+            "mid_flat": 0.1063,
+            "zcr": 0.0291,
+            "PQ": 7.958,
+            "CE": 7.941,
+            "CU": 8.138
+          },
+          "W2": {
+            "rms_db": -18.38,
+            "lufs": -16.7,
+            "hf_flat": 0.29,
+            "mid_flat": 0.093,
+            "zcr": 0.0216,
+            "PQ": 8.0,
+            "CE": 7.803,
+            "CU": 8.127
+          },
+          "W3": {
+            "rms_db": -19.0,
+            "lufs": -16.84,
+            "hf_flat": 0.2166,
+            "mid_flat": 0.0807,
+            "zcr": 0.0521,
+            "PQ": 7.817,
+            "CE": 7.53,
+            "CU": 8.004
+          },
+          "W4": {
+            "rms_db": -18.14,
+            "lufs": -15.89,
+            "hf_flat": 0.2359,
+            "mid_flat": 0.0468,
+            "zcr": 0.0246,
+            "PQ": 7.796,
+            "CE": 7.774,
+            "CU": 7.991
+          }
+        }
+      },
+      "vibes01_midnight_lounge": {
+        "dur_s": 58.0,
+        "abc_chars": 1417,
+        "abc_runaway": false,
+        "body_PQ": 8.231,
+        "tail_min_PQ": 8.022,
+        "tail_PQ_drop": 0.209,
+        "body_CE": 7.854,
+        "tail_min_CE": 7.731,
+        "tail_CE_drop": 0.123,
+        "tail_coh_w3": 0.981,
+        "tail_coh_w4": 0.9192,
+        "tail_coh_min": 0.9192,
+        "tail_hf_max": 0.2832,
+        "tail_mf_max": 0.0955,
+        "tail_rms_drop": 2.16,
+        "tail_min_lufs": -14.82,
+        "tail_stutter": 0.5385,
+        "tail_ok": true,
+        "fail_reasons": [],
+        "windows": {
+          "W1": {
+            "rms_db": -14.51,
+            "lufs": -12.4,
+            "hf_flat": 0.2698,
+            "mid_flat": 0.0806,
+            "zcr": 0.0304,
+            "PQ": 8.211,
+            "CE": 7.763,
+            "CU": 8.237
+          },
+          "W2": {
+            "rms_db": -14.1,
+            "lufs": -11.92,
+            "hf_flat": 0.2208,
+            "mid_flat": 0.0955,
+            "zcr": 0.0257,
+            "PQ": 8.251,
+            "CE": 7.946,
+            "CU": 8.256
+          },
+          "W3": {
+            "rms_db": -15.03,
+            "lufs": -13.51,
+            "hf_flat": 0.2667,
+            "mid_flat": 0.0955,
+            "zcr": 0.0322,
+            "PQ": 8.186,
+            "CE": 7.785,
+            "CU": 8.22
+          },
+          "W4": {
+            "rms_db": -16.46,
+            "lufs": -14.82,
+            "hf_flat": 0.2832,
+            "mid_flat": 0.0673,
+            "zcr": 0.0233,
+            "PQ": 8.022,
+            "CE": 7.731,
+            "CU": 7.986
+          }
+        }
+      },
+      "compare_sax01": {
+        "dur_s": 58.0,
+        "abc_chars": 2022,
+        "abc_runaway": false,
+        "body_PQ": 8.281,
+        "tail_min_PQ": 8.145,
+        "tail_PQ_drop": 0.136,
+        "body_CE": 8.025,
+        "tail_min_CE": 7.9,
+        "tail_CE_drop": 0.125,
+        "tail_coh_w3": 0.9905,
+        "tail_coh_w4": 0.9706,
+        "tail_coh_min": 0.9706,
+        "tail_hf_max": 0.2439,
+        "tail_mf_max": 0.1196,
+        "tail_rms_drop": 1.42,
+        "tail_min_lufs": -15.32,
+        "tail_stutter": 0.5026,
+        "tail_ok": true,
+        "fail_reasons": [],
+        "windows": {
+          "W1": {
+            "rms_db": -15.84,
+            "lufs": -13.76,
+            "hf_flat": 0.2615,
+            "mid_flat": 0.0549,
+            "zcr": 0.0493,
+            "PQ": 8.334,
+            "CE": 8.065,
+            "CU": 8.24
+          },
+          "W2": {
+            "rms_db": -15.93,
+            "lufs": -13.72,
+            "hf_flat": 0.2664,
+            "mid_flat": 0.0549,
+            "zcr": 0.0532,
+            "PQ": 8.229,
+            "CE": 7.985,
+            "CU": 8.176
+          },
+          "W3": {
+            "rms_db": -16.51,
+            "lufs": -14.29,
+            "hf_flat": 0.2439,
+            "mid_flat": 0.0781,
+            "zcr": 0.0477,
+            "PQ": 8.145,
+            "CE": 7.9,
+            "CU": 8.114
+          },
+          "W4": {
+            "rms_db": -17.31,
+            "lufs": -15.32,
+            "hf_flat": 0.2013,
+            "mid_flat": 0.1196,
+            "zcr": 0.0459,
+            "PQ": 8.203,
+            "CE": 8.072,
+            "CU": 8.123
+          }
+        }
+      },
+      "compare_sax02": {
+        "dur_s": 58.0,
+        "abc_chars": 954,
+        "abc_runaway": false,
+        "body_PQ": 7.71,
+        "tail_min_PQ": 7.759,
+        "tail_PQ_drop": -0.049,
+        "body_CE": 8.101,
+        "tail_min_CE": 7.953,
+        "tail_CE_drop": 0.148,
+        "tail_coh_w3": 0.9769,
+        "tail_coh_w4": 0.9523,
+        "tail_coh_min": 0.9523,
+        "tail_hf_max": 0.3022,
+        "tail_mf_max": 0.1019,
+        "tail_rms_drop": 0.3,
+        "tail_min_lufs": -16.54,
+        "tail_stutter": 0.4558,
+        "tail_ok": true,
+        "fail_reasons": [],
+        "windows": {
+          "W1": {
+            "rms_db": -17.3,
+            "lufs": -16.46,
+            "hf_flat": 0.2284,
+            "mid_flat": 0.0874,
+            "zcr": 0.0274,
+            "PQ": 7.495,
+            "CE": 8.119,
+            "CU": 7.985
+          },
+          "W2": {
+            "rms_db": -17.45,
+            "lufs": -16.54,
+            "hf_flat": 0.292,
+            "mid_flat": 0.0866,
+            "zcr": 0.0294,
+            "PQ": 7.926,
+            "CE": 8.084,
+            "CU": 8.112
+          },
+          "W3": {
+            "rms_db": -17.68,
+            "lufs": -16.54,
+            "hf_flat": 0.2396,
+            "mid_flat": 0.1019,
+            "zcr": 0.0339,
+            "PQ": 7.759,
+            "CE": 8.127,
+            "CU": 8.083
+          },
+          "W4": {
+            "rms_db": -17.45,
+            "lufs": -16.12,
+            "hf_flat": 0.3022,
+            "mid_flat": 0.0981,
+            "zcr": 0.0566,
+            "PQ": 7.85,
+            "CE": 7.953,
+            "CU": 8.134
+          }
+        }
+      },
+      "compare_trance01": {
+        "dur_s": 58.0,
+        "abc_chars": 1736,
+        "abc_runaway": false,
+        "body_PQ": 7.789,
+        "tail_min_PQ": 7.631,
+        "tail_PQ_drop": 0.158,
+        "body_CE": 6.637,
+        "tail_min_CE": 6.604,
+        "tail_CE_drop": 0.033,
+        "tail_coh_w3": 0.9804,
+        "tail_coh_w4": 0.8958,
+        "tail_coh_min": 0.8958,
+        "tail_hf_max": 0.3248,
+        "tail_mf_max": 0.1038,
+        "tail_rms_drop": -1.43,
+        "tail_min_lufs": -13.04,
+        "tail_stutter": 0.6312,
+        "tail_ok": true,
+        "fail_reasons": [],
+        "windows": {
+          "W1": {
+            "rms_db": -18.4,
+            "lufs": -15.25,
+            "hf_flat": 0.295,
+            "mid_flat": 0.0666,
+            "zcr": 0.0684,
+            "PQ": 7.947,
+            "CE": 6.83,
+            "CU": 7.734
+          },
+          "W2": {
+            "rms_db": -17.91,
+            "lufs": -13.6,
+            "hf_flat": 0.3625,
+            "mid_flat": 0.0695,
+            "zcr": 0.1338,
+            "PQ": 7.631,
+            "CE": 6.444,
+            "CU": 7.477
+          },
+          "W3": {
+            "rms_db": -16.73,
+            "lufs": -13.04,
+            "hf_flat": 0.3248,
+            "mid_flat": 0.0738,
+            "zcr": 0.135,
+            "PQ": 7.631,
+            "CE": 6.604,
+            "CU": 7.627
+          },
+          "W4": {
+            "rms_db": -13.57,
+            "lufs": -11.91,
+            "hf_flat": 0.2546,
+            "mid_flat": 0.1038,
+            "zcr": 0.0959,
+            "PQ": 8.283,
+            "CE": 7.506,
+            "CU": 8.209
+          }
+        }
+      }
+    }
+  },
+  "gate10_free": {
+    "passed": 11,
+    "total": 12
+  },
+  "gate10_jazz": {
+    "passed": 9,
+    "total": 9
+  },
+  "gate11_free": {
+    "total": 12,
+    "passed": 1,
+    "failed": 11,
+    "mean_audio_max3x": 0.8575,
+    "mean_key_mod": 0.0293,
+    "abc_3x_tracks": 5,
+    "results": [
+      {
+        "track": "bass01_upright_pocket",
+        "abc_bars": 35,
+        "abc_3x_count": 1,
+        "abc_3x_hits": [
+          {
+            "span": 2,
+            "bar": 17,
+            "motif": "EG|cBGFECB,"
+          }
+        ],
+        "audio_max3x_sim": 0.8958,
+        "audio_max3x_per_s": 5.5,
+        "audio_max3x_start_s": 34.5,
+        "mod3_lift": -0.0123,
+        "key_mod": 0.0256,
+        "passed": false,
+        "failures": [
+          "abc_3x_repeat(1)",
+          "audio_3x_repeat(sim=0.896,per=5.50s@34.5s)"
+        ]
+      },
+      {
+        "track": "flute01_bossa_breeze",
+        "abc_bars": 90,
+        "abc_3x_count": 0,
+        "abc_3x_hits": [],
+        "audio_max3x_sim": 0.7214,
+        "audio_max3x_per_s": 2.75,
+        "audio_max3x_start_s": 42.0,
+        "mod3_lift": 0.0623,
+        "key_mod": 0.0351,
+        "passed": true,
+        "failures": []
+      },
+      {
+        "track": "guitar01_warm_hollow",
+        "abc_bars": 44,
+        "abc_3x_count": 0,
+        "abc_3x_hits": [],
+        "audio_max3x_sim": 0.8468,
+        "audio_max3x_per_s": 2.75,
+        "audio_max3x_start_s": 48.0,
+        "mod3_lift": 0.0444,
+        "key_mod": 0.0109,
+        "passed": false,
+        "failures": [
+          "audio_3x_repeat(sim=0.847,per=2.75s@48.0s)",
+          "flat_harmony(key_mod=0.011)"
+        ]
+      },
+      {
+        "track": "piano01_cafe_felt",
+        "abc_bars": 65,
+        "abc_3x_count": 0,
+        "abc_3x_hits": [],
+        "audio_max3x_sim": 0.9176,
+        "audio_max3x_per_s": 2.5,
+        "audio_max3x_start_s": 1.5,
+        "mod3_lift": 0.0293,
+        "key_mod": 0.0158,
+        "passed": false,
+        "failures": [
+          "audio_3x_repeat(sim=0.918,per=2.50s@1.5s)",
+          "flat_harmony(key_mod=0.016)"
+        ]
+      },
+      {
+        "track": "rhodes01_rainy_night",
+        "abc_bars": 60,
+        "abc_3x_count": 1,
+        "abc_3x_hits": [
+          {
+            "span": 4,
+            "bar": 0,
+            "motif": "EFAF|BB|BcA|AF"
+          }
+        ],
+        "audio_max3x_sim": 0.9508,
+        "audio_max3x_per_s": 5.5,
+        "audio_max3x_start_s": 22.5,
+        "mod3_lift": 0.0125,
+        "key_mod": 0.0124,
+        "passed": false,
+        "failures": [
+          "abc_3x_repeat(1)",
+          "audio_3x_repeat(sim=0.951,per=5.50s@22.5s)",
+          "flat_harmony(key_mod=0.012)"
+        ]
+      },
+      {
+        "track": "sax01_midnight_tenor",
+        "abc_bars": 128,
+        "abc_3x_count": 0,
+        "abc_3x_hits": [],
+        "audio_max3x_sim": 0.8436,
+        "audio_max3x_per_s": 2.0,
+        "audio_max3x_start_s": 47.0,
+        "mod3_lift": 0.0071,
+        "key_mod": 0.0043,
+        "passed": false,
+        "failures": [
+          "audio_3x_repeat(sim=0.844,per=2.00s@47.0s)",
+          "flat_harmony(key_mod=0.004)"
+        ]
+      },
+      {
+        "track": "sax02_rainy_alto",
+        "abc_bars": 33,
+        "abc_3x_count": 2,
+        "abc_3x_hits": [
+          {
+            "span": 2,
+            "bar": 2,
+            "motif": "F,A,FEED|DFBGGF"
+          },
+          {
+            "span": 4,
+            "bar": 2,
+            "motif": "F,A,FEED|DFBGGF|F,A,FEED|DFBGGF"
+          }
+        ],
+        "audio_max3x_sim": 0.9416,
+        "audio_max3x_per_s": 5.0,
+        "audio_max3x_start_s": 33.5,
+        "mod3_lift": 0.013,
+        "key_mod": 0.0067,
+        "passed": false,
+        "failures": [
+          "abc_3x_repeat(2)",
+          "audio_3x_repeat(sim=0.942,per=5.00s@33.5s)",
+          "flat_harmony(key_mod=0.007)"
+        ]
+      },
+      {
+        "track": "sax03_velvet_soprano",
+        "abc_bars": 33,
+        "abc_3x_count": 0,
+        "abc_3x_hits": [],
+        "audio_max3x_sim": 0.8091,
+        "audio_max3x_per_s": 5.25,
+        "audio_max3x_start_s": 7.0,
+        "mod3_lift": 0.0452,
+        "key_mod": 0.0166,
+        "passed": false,
+        "failures": [
+          "flat_harmony(key_mod=0.017)"
+        ]
+      },
+      {
+        "track": "strings01_nujabes_cello",
+        "abc_bars": 71,
+        "abc_3x_count": 0,
+        "abc_3x_hits": [],
+        "audio_max3x_sim": 0.8361,
+        "audio_max3x_per_s": 2.75,
+        "audio_max3x_start_s": 46.0,
+        "mod3_lift": 0.0923,
+        "key_mod": 0.072,
+        "passed": false,
+        "failures": [
+          "audio_3x_repeat(sim=0.836,per=2.75s@46.0s)"
+        ]
+      },
+      {
+        "track": "trance01_euphoric_inst",
+        "abc_bars": 78,
+        "abc_3x_count": 0,
+        "abc_3x_hits": [],
+        "audio_max3x_sim": 0.8799,
+        "audio_max3x_per_s": 2.0,
+        "audio_max3x_start_s": 49.0,
+        "mod3_lift": -0.0188,
+        "key_mod": 0.0468,
+        "passed": false,
+        "failures": [
+          "audio_3x_repeat(sim=0.880,per=2.00s@49.0s)"
+        ]
+      },
+      {
+        "track": "trumpet01_muted_noir",
+        "abc_bars": 72,
+        "abc_3x_count": 3,
+        "abc_3x_hits": [
+          {
+            "span": 1,
+            "bar": 39,
+            "motif": "EEEDEFGAcAED"
+          },
+          {
+            "span": 2,
+            "bar": 9,
+            "motif": "AFDB,A,|A,"
+          },
+          {
+            "span": 4,
+            "bar": 46,
+            "motif": "EEEDEFGAcAED|EEEDEFGAcAED|EEEDEFGAcAcA|dddcdedcA"
+          }
+        ],
+        "audio_max3x_sim": 0.8903,
+        "audio_max3x_per_s": 5.25,
+        "audio_max3x_start_s": 23.5,
+        "mod3_lift": 0.058,
+        "key_mod": 0.0565,
+        "passed": false,
+        "failures": [
+          "abc_3x_repeat(3)",
+          "audio_3x_repeat(sim=0.890,per=5.25s@23.5s)"
+        ]
+      },
+      {
+        "track": "vibes01_midnight_lounge",
+        "abc_bars": 89,
+        "abc_3x_count": 1,
+        "abc_3x_hits": [
+          {
+            "span": 4,
+            "bar": 25,
+            "motif": "c'b|efa|gfece|e"
+          }
+        ],
+        "audio_max3x_sim": 0.7575,
+        "audio_max3x_per_s": 6.0,
+        "audio_max3x_start_s": 34.0,
+        "mod3_lift": 0.0741,
+        "key_mod": 0.0484,
+        "passed": false,
+        "failures": [
+          "abc_3x_repeat(1)"
+        ]
+      }
+    ]
+  },
+  "gate11_jazz": {
+    "total": 9,
+    "passed": 2,
+    "failed": 7,
+    "mean_audio_max3x": 0.8107,
+    "mean_key_mod": 0.0464,
+    "abc_3x_tracks": 2,
+    "results": [
+      {
+        "track": "breathe01_midnight_tenor_trio",
+        "abc_bars": 66,
+        "abc_3x_count": 1,
+        "abc_3x_hits": [
+          {
+            "span": 2,
+            "bar": 16,
+            "motif": "AGFD|DCB,A,"
+          }
+        ],
+        "audio_max3x_sim": 0.816,
+        "audio_max3x_per_s": 2.0,
+        "audio_max3x_start_s": 41.5,
+        "mod3_lift": 0.1402,
+        "key_mod": 0.2058,
+        "passed": false,
+        "failures": [
+          "abc_3x_repeat(1)"
+        ]
+      },
+      {
+        "track": "breathe02_waltz_3_4_chamber",
+        "abc_bars": 95,
+        "abc_3x_count": 0,
+        "abc_3x_hits": [],
+        "audio_max3x_sim": 0.7641,
+        "audio_max3x_per_s": 2.0,
+        "audio_max3x_start_s": 50.5,
+        "mod3_lift": 0.0932,
+        "key_mod": 0.0102,
+        "passed": false,
+        "failures": [
+          "flat_harmony(key_mod=0.010)"
+        ]
+      },
+      {
+        "track": "breathe04_rubato_felt_piano_cello",
+        "abc_bars": 66,
+        "abc_3x_count": 0,
+        "abc_3x_hits": [],
+        "audio_max3x_sim": 0.594,
+        "audio_max3x_per_s": 2.0,
+        "audio_max3x_start_s": 22.5,
+        "mod3_lift": 0.36,
+        "key_mod": 0.0691,
+        "passed": true,
+        "failures": []
+      },
+      {
+        "track": "jazz01_bill_evans_waltz",
+        "abc_bars": 27,
+        "abc_3x_count": 0,
+        "abc_3x_hits": [],
+        "audio_max3x_sim": 0.7473,
+        "audio_max3x_per_s": 7.0,
+        "audio_max3x_start_s": 29.0,
+        "mod3_lift": 0.1148,
+        "key_mod": 0.0623,
+        "passed": true,
+        "failures": []
+      },
+      {
+        "track": "jazz02_coltrane_midnight_ballad",
+        "abc_bars": 65,
+        "abc_3x_count": 0,
+        "abc_3x_hits": [],
+        "audio_max3x_sim": 0.8623,
+        "audio_max3x_per_s": 5.5,
+        "audio_max3x_start_s": 21.5,
+        "mod3_lift": 0.1226,
+        "key_mod": 0.0219,
+        "passed": false,
+        "failures": [
+          "audio_3x_repeat(sim=0.862,per=5.50s@21.5s)",
+          "flat_harmony(key_mod=0.022)"
+        ]
+      },
+      {
+        "track": "jazz03_miles_silent_noir",
+        "abc_bars": 36,
+        "abc_3x_count": 0,
+        "abc_3x_hits": [],
+        "audio_max3x_sim": 0.9179,
+        "audio_max3x_per_s": 4.0,
+        "audio_max3x_start_s": 12.0,
+        "mod3_lift": -0.0058,
+        "key_mod": 0.0206,
+        "passed": false,
+        "failures": [
+          "audio_3x_repeat(sim=0.918,per=4.00s@12.0s)",
+          "flat_harmony(key_mod=0.021)"
+        ]
+      },
+      {
+        "track": "sax01_midnight_tenor",
+        "abc_bars": 128,
+        "abc_3x_count": 0,
+        "abc_3x_hits": [],
+        "audio_max3x_sim": 0.8437,
+        "audio_max3x_per_s": 2.0,
+        "audio_max3x_start_s": 47.0,
+        "mod3_lift": 0.0071,
+        "key_mod": 0.0043,
+        "passed": false,
+        "failures": [
+          "audio_3x_repeat(sim=0.844,per=2.00s@47.0s)",
+          "flat_harmony(key_mod=0.004)"
+        ]
+      },
+      {
+        "track": "sax02_rainy_alto",
+        "abc_bars": 33,
+        "abc_3x_count": 2,
+        "abc_3x_hits": [
+          {
+            "span": 2,
+            "bar": 2,
+            "motif": "F,A,FEED|DFBGGF"
+          },
+          {
+            "span": 4,
+            "bar": 2,
+            "motif": "F,A,FEED|DFBGGF|F,A,FEED|DFBGGF"
+          }
+        ],
+        "audio_max3x_sim": 0.9416,
+        "audio_max3x_per_s": 5.0,
+        "audio_max3x_start_s": 33.5,
+        "mod3_lift": 0.013,
+        "key_mod": 0.0067,
+        "passed": false,
+        "failures": [
+          "abc_3x_repeat(2)",
+          "audio_3x_repeat(sim=0.942,per=5.00s@33.5s)",
+          "flat_harmony(key_mod=0.007)"
+        ]
+      },
+      {
+        "track": "sax03_velvet_soprano",
+        "abc_bars": 33,
+        "abc_3x_count": 0,
+        "abc_3x_hits": [],
+        "audio_max3x_sim": 0.8091,
+        "audio_max3x_per_s": 5.25,
+        "audio_max3x_start_s": 7.0,
+        "mod3_lift": 0.0452,
+        "key_mod": 0.0166,
+        "passed": false,
+        "failures": [
+          "flat_harmony(key_mod=0.017)"
+        ]
+      }
+    ]
+  },
+  "brush_free": {
+    "bass01_upright_pocket": {
+      "track": "bass01_upright_pocket",
+      "abc_bars": 35,
+      "abc_3x_count": 1,
+      "abc_3x_hits": [
+        {
+          "span": 2,
+          "bar": 17,
+          "motif": "EG|cBGFECB,"
+        }
+      ],
+      "audio_max3x_sim": 0.8958,
+      "audio_max3x_per_s": 5.5,
+      "audio_max3x_start_s": 34.5,
+      "mod3_lift": -0.0123,
+      "key_mod": 0.0256,
+      "passed": false,
+      "failures": [
+        "abc_3x_repeat(1)",
+        "audio_3x_repeat(sim=0.896,per=5.50s@34.5s)"
+      ],
+      "brush_sustain": 0.056716326624155045,
+      "brush_shimmer": 0.6433892250061035,
+      "tap_crest_db": 13.60824203491211,
+      "drum_flow": 0.42125471623569966,
+      "sec_evol": 0.17023025453090668,
+      "brush_clap": 0.39105015993118286,
+      "tap_clap": 0.043638505041599274,
+      "clap_margin": 0.3474116548895836
+    },
+    "flute01_bossa_breeze": {
+      "track": "flute01_bossa_breeze",
+      "abc_bars": 90,
+      "abc_3x_count": 0,
+      "abc_3x_hits": [],
+      "audio_max3x_sim": 0.7214,
+      "audio_max3x_per_s": 2.75,
+      "audio_max3x_start_s": 42.0,
+      "mod3_lift": 0.0623,
+      "key_mod": 0.0351,
+      "passed": true,
+      "failures": [],
+      "brush_sustain": 0.05285485461354256,
+      "brush_shimmer": 0.6946741938591003,
+      "tap_crest_db": 14.413244247436523,
+      "drum_flow": 0.005263799973803499,
+      "sec_evol": 0.29868918657302856,
+      "brush_clap": 0.3415091633796692,
+      "tap_clap": 0.052705880254507065,
+      "clap_margin": 0.2888032831251621
+    },
+    "guitar01_warm_hollow": {
+      "track": "guitar01_warm_hollow",
+      "abc_bars": 44,
+      "abc_3x_count": 0,
+      "abc_3x_hits": [],
+      "audio_max3x_sim": 0.8468,
+      "audio_max3x_per_s": 2.75,
+      "audio_max3x_start_s": 48.0,
+      "mod3_lift": 0.0444,
+      "key_mod": 0.0109,
+      "passed": false,
+      "failures": [
+        "audio_3x_repeat(sim=0.847,per=2.75s@48.0s)",
+        "flat_harmony(key_mod=0.011)"
+      ],
+      "brush_sustain": 0.046197354793548584,
+      "brush_shimmer": 0.7329488396644592,
+      "tap_crest_db": 12.937002182006836,
+      "drum_flow": 0.21962415632664656,
+      "sec_evol": 0.13998574018478394,
+      "brush_clap": 0.33688676357269287,
+      "tap_clap": 0.11753524839878082,
+      "clap_margin": 0.21935151517391205
+    },
+    "piano01_cafe_felt": {
+      "track": "piano01_cafe_felt",
+      "abc_bars": 65,
+      "abc_3x_count": 0,
+      "abc_3x_hits": [],
+      "audio_max3x_sim": 0.9176,
+      "audio_max3x_per_s": 2.5,
+      "audio_max3x_start_s": 1.5,
+      "mod3_lift": 0.0293,
+      "key_mod": 0.0158,
+      "passed": false,
+      "failures": [
+        "audio_3x_repeat(sim=0.918,per=2.50s@1.5s)",
+        "flat_harmony(key_mod=0.016)"
+      ],
+      "brush_sustain": 0.042808905243873596,
+      "brush_shimmer": 0.6880412697792053,
+      "tap_crest_db": 13.729654312133789,
+      "drum_flow": -0.02174912409158096,
+      "sec_evol": 0.10824837535619736,
+      "brush_clap": 0.3510802686214447,
+      "tap_clap": 0.14783433079719543,
+      "clap_margin": 0.20324593782424927
+    },
+    "rhodes01_rainy_night": {
+      "track": "rhodes01_rainy_night",
+      "abc_bars": 60,
+      "abc_3x_count": 1,
+      "abc_3x_hits": [
+        {
+          "span": 4,
+          "bar": 0,
+          "motif": "EFAF|BB|BcA|AF"
+        }
+      ],
+      "audio_max3x_sim": 0.9508,
+      "audio_max3x_per_s": 5.5,
+      "audio_max3x_start_s": 22.5,
+      "mod3_lift": 0.0125,
+      "key_mod": 0.0124,
+      "passed": false,
+      "failures": [
+        "abc_3x_repeat(1)",
+        "audio_3x_repeat(sim=0.951,per=5.50s@22.5s)",
+        "flat_harmony(key_mod=0.012)"
+      ],
+      "brush_sustain": 0.02271803840994835,
+      "brush_shimmer": 0.7332495450973511,
+      "tap_crest_db": 14.017868995666504,
+      "drum_flow": -0.24155542620213794,
+      "sec_evol": 0.25615015625953674,
+      "brush_clap": 0.349347323179245,
+      "tap_clap": 0.07088901102542877,
+      "clap_margin": 0.2784583121538162
+    },
+    "sax01_midnight_tenor": {
+      "track": "sax01_midnight_tenor",
+      "abc_bars": 128,
+      "abc_3x_count": 0,
+      "abc_3x_hits": [],
+      "audio_max3x_sim": 0.8436,
+      "audio_max3x_per_s": 2.0,
+      "audio_max3x_start_s": 47.0,
+      "mod3_lift": 0.0071,
+      "key_mod": 0.0043,
+      "passed": false,
+      "failures": [
+        "audio_3x_repeat(sim=0.844,per=2.00s@47.0s)",
+        "flat_harmony(key_mod=0.004)"
+      ],
+      "brush_sustain": 0.07041121274232864,
+      "brush_shimmer": 0.703913688659668,
+      "tap_crest_db": 10.530778884887695,
+      "drum_flow": 0.026577035427006027,
+      "sec_evol": 0.14845654368400574,
+      "brush_clap": 0.3794052004814148,
+      "tap_clap": -0.029843349009752274,
+      "clap_margin": 0.40924854949116707
+    },
+    "sax02_rainy_alto": {
+      "track": "sax02_rainy_alto",
+      "abc_bars": 33,
+      "abc_3x_count": 2,
+      "abc_3x_hits": [
+        {
+          "span": 2,
+          "bar": 2,
+          "motif": "F,A,FEED|DFBGGF"
+        },
+        {
+          "span": 4,
+          "bar": 2,
+          "motif": "F,A,FEED|DFBGGF|F,A,FEED|DFBGGF"
+        }
+      ],
+      "audio_max3x_sim": 0.9416,
+      "audio_max3x_per_s": 5.0,
+      "audio_max3x_start_s": 33.5,
+      "mod3_lift": 0.013,
+      "key_mod": 0.0067,
+      "passed": false,
+      "failures": [
+        "abc_3x_repeat(2)",
+        "audio_3x_repeat(sim=0.942,per=5.00s@33.5s)",
+        "flat_harmony(key_mod=0.007)"
+      ],
+      "brush_sustain": 0.04941948130726814,
+      "brush_shimmer": 0.7304539680480957,
+      "tap_crest_db": 14.023473739624023,
+      "drum_flow": 0.23783960706051605,
+      "sec_evol": 0.41866445541381836,
+      "brush_clap": 0.37171071767807007,
+      "tap_clap": 0.030541470274329185,
+      "clap_margin": 0.3411692474037409
+    },
+    "sax03_velvet_soprano": {
+      "track": "sax03_velvet_soprano",
+      "abc_bars": 33,
+      "abc_3x_count": 0,
+      "abc_3x_hits": [],
+      "audio_max3x_sim": 0.8091,
+      "audio_max3x_per_s": 5.25,
+      "audio_max3x_start_s": 7.0,
+      "mod3_lift": 0.0452,
+      "key_mod": 0.0166,
+      "passed": false,
+      "failures": [
+        "flat_harmony(key_mod=0.017)"
+      ],
+      "brush_sustain": 0.07111801952123642,
+      "brush_shimmer": 0.7098955512046814,
+      "tap_crest_db": 12.854819297790527,
+      "drum_flow": 0.4479095671900234,
+      "sec_evol": 0.13044552505016327,
+      "brush_clap": 0.3825307786464691,
+      "tap_clap": -0.0026168953627347946,
+      "clap_margin": 0.3851476740092039
+    },
+    "strings01_nujabes_cello": {
+      "track": "strings01_nujabes_cello",
+      "abc_bars": 71,
+      "abc_3x_count": 0,
+      "abc_3x_hits": [],
+      "audio_max3x_sim": 0.8361,
+      "audio_max3x_per_s": 2.75,
+      "audio_max3x_start_s": 46.0,
+      "mod3_lift": 0.0923,
+      "key_mod": 0.072,
+      "passed": false,
+      "failures": [
+        "audio_3x_repeat(sim=0.836,per=2.75s@46.0s)"
+      ],
+      "brush_sustain": 0.007768715266138315,
+      "brush_shimmer": 0.674003541469574,
+      "tap_crest_db": 13.945908546447754,
+      "drum_flow": 0.14812025644581997,
+      "sec_evol": 0.179213747382164,
+      "brush_clap": 0.31988993287086487,
+      "tap_clap": 0.11229202151298523,
+      "clap_margin": 0.20759791135787964
+    },
+    "trance01_euphoric_inst": {
+      "track": "trance01_euphoric_inst",
+      "abc_bars": 78,
+      "abc_3x_count": 0,
+      "abc_3x_hits": [],
+      "audio_max3x_sim": 0.8799,
+      "audio_max3x_per_s": 2.0,
+      "audio_max3x_start_s": 49.0,
+      "mod3_lift": -0.0188,
+      "key_mod": 0.0468,
+      "passed": false,
+      "failures": [
+        "audio_3x_repeat(sim=0.880,per=2.00s@49.0s)"
+      ],
+      "brush_sustain": 0.13694894313812256,
+      "brush_shimmer": 0.646558940410614,
+      "tap_crest_db": 11.896932601928711,
+      "drum_flow": 0.3302708542985446,
+      "sec_evol": 0.1513306349515915,
+      "brush_clap": 0.24293820559978485,
+      "tap_clap": 0.03293982893228531,
+      "clap_margin": 0.20999837666749954
+    },
+    "trumpet01_muted_noir": {
+      "track": "trumpet01_muted_noir",
+      "abc_bars": 72,
+      "abc_3x_count": 3,
+      "abc_3x_hits": [
+        {
+          "span": 1,
+          "bar": 39,
+          "motif": "EEEDEFGAcAED"
+        },
+        {
+          "span": 2,
+          "bar": 9,
+          "motif": "AFDB,A,|A,"
+        },
+        {
+          "span": 4,
+          "bar": 46,
+          "motif": "EEEDEFGAcAED|EEEDEFGAcAED|EEEDEFGAcAcA|dddcdedcA"
+        }
+      ],
+      "audio_max3x_sim": 0.8903,
+      "audio_max3x_per_s": 5.25,
+      "audio_max3x_start_s": 23.5,
+      "mod3_lift": 0.058,
+      "key_mod": 0.0565,
+      "passed": false,
+      "failures": [
+        "abc_3x_repeat(3)",
+        "audio_3x_repeat(sim=0.890,per=5.25s@23.5s)"
+      ],
+      "brush_sustain": 0.08263017982244492,
+      "brush_shimmer": 0.7406664490699768,
+      "tap_crest_db": 14.537205696105957,
+      "drum_flow": 0.07837971987885388,
+      "sec_evol": 0.20292852818965912,
+      "brush_clap": 0.37719446420669556,
+      "tap_clap": 0.0774809718132019,
+      "clap_margin": 0.29971349239349365
+    },
+    "vibes01_midnight_lounge": {
+      "track": "vibes01_midnight_lounge",
+      "abc_bars": 89,
+      "abc_3x_count": 1,
+      "abc_3x_hits": [
+        {
+          "span": 4,
+          "bar": 25,
+          "motif": "c'b|efa|gfece|e"
+        }
+      ],
+      "audio_max3x_sim": 0.7575,
+      "audio_max3x_per_s": 6.0,
+      "audio_max3x_start_s": 34.0,
+      "mod3_lift": 0.0741,
+      "key_mod": 0.0484,
+      "passed": false,
+      "failures": [
+        "abc_3x_repeat(1)"
+      ],
+      "brush_sustain": 0.035337116569280624,
+      "brush_shimmer": 0.705577552318573,
+      "tap_crest_db": 12.667818069458008,
+      "drum_flow": 0.1560315647486345,
+      "sec_evol": 0.26726609468460083,
+      "brush_clap": 0.4082772731781006,
+      "tap_clap": 0.06945516169071198,
+      "clap_margin": 0.3388221114873886
+    }
+  },
+  "brush_jazz": {
+    "breathe01_midnight_tenor_trio": {
+      "track": "breathe01_midnight_tenor_trio",
+      "abc_bars": 66,
+      "abc_3x_count": 1,
+      "abc_3x_hits": [
+        {
+          "span": 2,
+          "bar": 16,
+          "motif": "AGFD|DCB,A,"
+        }
+      ],
+      "audio_max3x_sim": 0.816,
+      "audio_max3x_per_s": 2.0,
+      "audio_max3x_start_s": 41.5,
+      "mod3_lift": 0.1402,
+      "key_mod": 0.2058,
+      "passed": false,
+      "failures": [
+        "abc_3x_repeat(1)"
+      ],
+      "brush_sustain": 0.05524228885769844,
+      "brush_shimmer": 0.6344372034072876,
+      "tap_crest_db": 11.547584533691406,
+      "drum_flow": -0.014624330271360257,
+      "sec_evol": 0.21783997118473053,
+      "brush_clap": 0.32340559363365173,
+      "tap_clap": -0.0009350939653813839,
+      "clap_margin": 0.3243406875990331
+    },
+    "breathe02_waltz_3_4_chamber": {
+      "track": "breathe02_waltz_3_4_chamber",
+      "abc_bars": 95,
+      "abc_3x_count": 0,
+      "abc_3x_hits": [],
+      "audio_max3x_sim": 0.7641,
+      "audio_max3x_per_s": 2.0,
+      "audio_max3x_start_s": 50.5,
+      "mod3_lift": 0.0932,
+      "key_mod": 0.0102,
+      "passed": false,
+      "failures": [
+        "flat_harmony(key_mod=0.010)"
+      ],
+      "brush_sustain": 0.05988672748208046,
+      "brush_shimmer": 0.7036100029945374,
+      "tap_crest_db": 12.936408996582031,
+      "drum_flow": 0.07823306052067577,
+      "sec_evol": 0.19313816726207733,
+      "brush_clap": 0.31160563230514526,
+      "tap_clap": 0.07613726705312729,
+      "clap_margin": 0.23546836525201797
+    },
+    "breathe04_rubato_felt_piano_cello": {
+      "track": "breathe04_rubato_felt_piano_cello",
+      "abc_bars": 66,
+      "abc_3x_count": 0,
+      "abc_3x_hits": [],
+      "audio_max3x_sim": 0.594,
+      "audio_max3x_per_s": 2.0,
+      "audio_max3x_start_s": 22.5,
+      "mod3_lift": 0.36,
+      "key_mod": 0.0691,
+      "passed": true,
+      "failures": [],
+      "brush_sustain": 0.11288465559482574,
+      "brush_shimmer": 0.5270998477935791,
+      "tap_crest_db": 11.956252098083496,
+      "drum_flow": 0.029099257828673536,
+      "sec_evol": 0.2861931025981903,
+      "brush_clap": 0.2735370993614197,
+      "tap_clap": 0.07049822062253952,
+      "clap_margin": 0.20303887873888016
+    },
+    "jazz01_bill_evans_waltz": {
+      "track": "jazz01_bill_evans_waltz",
+      "abc_bars": 27,
+      "abc_3x_count": 0,
+      "abc_3x_hits": [],
+      "audio_max3x_sim": 0.7473,
+      "audio_max3x_per_s": 7.0,
+      "audio_max3x_start_s": 29.0,
+      "mod3_lift": 0.1148,
+      "key_mod": 0.0623,
+      "passed": true,
+      "failures": [],
+      "brush_sustain": 0.008914957754313946,
+      "brush_shimmer": 0.6789538264274597,
+      "tap_crest_db": 14.256546020507812,
+      "drum_flow": -0.44432351173484813,
+      "sec_evol": 0.17030617594718933,
+      "brush_clap": 0.22702522575855255,
+      "tap_clap": 0.049435220658779144,
+      "clap_margin": 0.1775900050997734
+    },
+    "jazz02_coltrane_midnight_ballad": {
+      "track": "jazz02_coltrane_midnight_ballad",
+      "abc_bars": 65,
+      "abc_3x_count": 0,
+      "abc_3x_hits": [],
+      "audio_max3x_sim": 0.8623,
+      "audio_max3x_per_s": 5.5,
+      "audio_max3x_start_s": 21.5,
+      "mod3_lift": 0.1226,
+      "key_mod": 0.0219,
+      "passed": false,
+      "failures": [
+        "audio_3x_repeat(sim=0.862,per=5.50s@21.5s)",
+        "flat_harmony(key_mod=0.022)"
+      ],
+      "brush_sustain": 0.054900191724300385,
+      "brush_shimmer": 0.6945817470550537,
+      "tap_crest_db": 9.833535194396973,
+      "drum_flow": 0.3999781864285951,
+      "sec_evol": 0.3002220094203949,
+      "brush_clap": 0.23568809032440186,
+      "tap_clap": 0.15488582849502563,
+      "clap_margin": 0.08080226182937622
+    },
+    "jazz03_miles_silent_noir": {
+      "track": "jazz03_miles_silent_noir",
+      "abc_bars": 36,
+      "abc_3x_count": 0,
+      "abc_3x_hits": [],
+      "audio_max3x_sim": 0.9179,
+      "audio_max3x_per_s": 4.0,
+      "audio_max3x_start_s": 12.0,
+      "mod3_lift": -0.0058,
+      "key_mod": 0.0206,
+      "passed": false,
+      "failures": [
+        "audio_3x_repeat(sim=0.918,per=4.00s@12.0s)",
+        "flat_harmony(key_mod=0.021)"
+      ],
+      "brush_sustain": 0.06458372622728348,
+      "brush_shimmer": 0.7049620747566223,
+      "tap_crest_db": 14.249333381652832,
+      "drum_flow": 0.4206886097430005,
+      "sec_evol": 0.24870195984840393,
+      "brush_clap": 0.4085472524166107,
+      "tap_clap": 0.18621715903282166,
+      "clap_margin": 0.22233009338378906
+    },
+    "sax01_midnight_tenor": {
+      "track": "sax01_midnight_tenor",
+      "abc_bars": 128,
+      "abc_3x_count": 0,
+      "abc_3x_hits": [],
+      "audio_max3x_sim": 0.8437,
+      "audio_max3x_per_s": 2.0,
+      "audio_max3x_start_s": 47.0,
+      "mod3_lift": 0.0071,
+      "key_mod": 0.0043,
+      "passed": false,
+      "failures": [
+        "audio_3x_repeat(sim=0.844,per=2.00s@47.0s)",
+        "flat_harmony(key_mod=0.004)"
+      ],
+      "brush_sustain": 0.07044583559036255,
+      "brush_shimmer": 0.7038972973823547,
+      "tap_crest_db": 10.530280113220215,
+      "drum_flow": 0.026729154489911915,
+      "sec_evol": 0.1484384685754776,
+      "brush_clap": 0.3795020282268524,
+      "tap_clap": -0.02969541773200035,
+      "clap_margin": 0.40919744595885277
+    },
+    "sax02_rainy_alto": {
+      "track": "sax02_rainy_alto",
+      "abc_bars": 33,
+      "abc_3x_count": 2,
+      "abc_3x_hits": [
+        {
+          "span": 2,
+          "bar": 2,
+          "motif": "F,A,FEED|DFBGGF"
+        },
+        {
+          "span": 4,
+          "bar": 2,
+          "motif": "F,A,FEED|DFBGGF|F,A,FEED|DFBGGF"
+        }
+      ],
+      "audio_max3x_sim": 0.9416,
+      "audio_max3x_per_s": 5.0,
+      "audio_max3x_start_s": 33.5,
+      "mod3_lift": 0.013,
+      "key_mod": 0.0067,
+      "passed": false,
+      "failures": [
+        "abc_3x_repeat(2)",
+        "audio_3x_repeat(sim=0.942,per=5.00s@33.5s)",
+        "flat_harmony(key_mod=0.007)"
+      ],
+      "brush_sustain": 0.04941472411155701,
+      "brush_shimmer": 0.7304654121398926,
+      "tap_crest_db": 14.022665023803711,
+      "drum_flow": 0.23809410271521433,
+      "sec_evol": 0.4186460077762604,
+      "brush_clap": 0.37171852588653564,
+      "tap_clap": 0.030514949932694435,
+      "clap_margin": 0.3412035759538412
+    },
+    "sax03_velvet_soprano": {
+      "track": "sax03_velvet_soprano",
+      "abc_bars": 33,
+      "abc_3x_count": 0,
+      "abc_3x_hits": [],
+      "audio_max3x_sim": 0.8091,
+      "audio_max3x_per_s": 5.25,
+      "audio_max3x_start_s": 7.0,
+      "mod3_lift": 0.0452,
+      "key_mod": 0.0166,
+      "passed": false,
+      "failures": [
+        "flat_harmony(key_mod=0.017)"
+      ],
+      "brush_sustain": 0.0711064487695694,
+      "brush_shimmer": 0.7098994851112366,
+      "tap_crest_db": 12.853774070739746,
+      "drum_flow": 0.4478847095402607,
+      "sec_evol": 0.13044674694538116,
+      "brush_clap": 0.3825521469116211,
+      "tap_clap": -0.00258549302816391,
+      "clap_margin": 0.385137639939785
+    }
+  }
+}

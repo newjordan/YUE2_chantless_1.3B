@@ -1,0 +1,113 @@
+{
+  "student": "v15_unpruned_master_0979g_final",
+  "elapsed_sec": 194.0,
+  "results": {
+    "0_raw_student": {
+      "ar_task": 0.069428,
+      "ar_gen": 0.096065,
+      "ode16": {
+        "mse": 0.03958,
+        "cos": 0.98703,
+        "hf": 0.06352,
+        "stdR": 1.0089,
+        "hfR": 1.01359
+      }
+    },
+    "1_gauge_procrustes_all": {
+      "ar_task": 0.069496,
+      "ar_gen": 0.096036,
+      "ode16": {
+        "mse": 0.04365,
+        "cos": 0.9861,
+        "hf": 0.07066,
+        "stdR": 1.01107,
+        "hfR": 1.01501
+      },
+      "median_cond": 1.0,
+      "max_cond": 1.0,
+      "delta_ar_task": 6.8e-05,
+      "delta_ar_gen": -2.9e-05,
+      "delta_ode16_mse": 0.00407
+    },
+    "2_gauge_procrustes_sink": {
+      "ar_task": 0.069492,
+      "ar_gen": 0.095915,
+      "ode16": {
+        "mse": 0.04251,
+        "cos": 0.98646,
+        "hf": 0.06831,
+        "stdR": 1.01091,
+        "hfR": 1.01462
+      },
+      "median_cond": 1.0,
+      "max_cond": 1.0,
+      "delta_ar_task": 6.4e-05,
+      "delta_ar_gen": -0.00015,
+      "delta_ode16_mse": 0.00293
+    },
+    "3_gauge_ridge_lam0.01": {
+      "ar_task": 0.069461,
+      "ar_gen": 0.095937,
+      "ode16": {
+        "mse": 0.04272,
+        "cos": 0.98629,
+        "hf": 0.07,
+        "stdR": 1.01082,
+        "hfR": 1.01279
+      },
+      "median_cond": 1.888,
+      "max_cond": 60.578,
+      "delta_ar_task": 3.3e-05,
+      "delta_ar_gen": -0.000128,
+      "delta_ode16_mse": 0.00314
+    },
+    "4_gauge_ridge_lam0.05": {
+      "ar_task": 0.069502,
+      "ar_gen": 0.095868,
+      "ode16": {
+        "mse": 0.04963,
+        "cos": 0.98435,
+        "hf": 0.08082,
+        "stdR": 1.01626,
+        "hfR": 1.01945
+      },
+      "median_cond": 2.188,
+      "max_cond": 50.198,
+      "delta_ar_task": 7.4e-05,
+      "delta_ar_gen": -0.000197,
+      "delta_ode16_mse": 0.01005
+    },
+    "5_gauge_ridge_lam0.1": {
+      "ar_task": 0.069485,
+      "ar_gen": 0.095902,
+      "ode16": {
+        "mse": 0.05999,
+        "cos": 0.98137,
+        "hf": 0.09602,
+        "stdR": 1.02148,
+        "hfR": 1.02513
+      },
+      "median_cond": 2.603,
+      "max_cond": 45.992,
+      "delta_ar_task": 5.7e-05,
+      "delta_ar_gen": -0.000163,
+      "delta_ode16_mse": 0.02041
+    },
+    "6_gauge_ridge_all_lam0.05": {
+      "ar_task": 0.069457,
+      "ar_gen": 0.095904,
+      "ode16": {
+        "mse": 0.0483,
+        "cos": 0.9847,
+        "hf": 0.0788,
+        "stdR": 1.01483,
+        "hfR": 1.01911
+      },
+      "median_cond": 2.185,
+      "max_cond": 50.196,
+      "delta_ar_task": 2.9e-05,
+      "delta_ar_gen": -0.000161,
+      "delta_ode16_mse": 0.00872
+    }
+  }
+}

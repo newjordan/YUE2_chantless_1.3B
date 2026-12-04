@@ -1,0 +1,28 @@
+Chantless V20c-V17fAR-NAR3840-088G — +0.148 GiB Over V19b (ZERO IQ2_XXS / ZERO IQ2_XS!)
+========================================================================================
+Listening Board : http://atlas-omarchy:8787/#chantless-v20-088g (48 MP3s: V19b, V20c, V17f, V68)
+Export Location : toymaker:~/chantless_sub1g/out_models/v20c_v17far_nar3840_088g/
+                  turbo:~/v20_eval/models/v20c_v17far_nar3840_088g/
+AR+NAR GGUF     : 942,333,952 B (898.68 MiB = 0.8776 GiB | +0.1482 GiB vs V19b)
+FP16 VAE + Side : 265,356,271 B (253.06 MiB, untouched stock audiocpp_cli F16 VAE)
+TOTAL ALL-IN    : 1,207,690,223 B (1151.74 MiB = 1.1247 GiB / 1.2077 GB)
+SHA-256 (GGUF)  : a9378ffc98f07dd58bb17a1e4da1e2912960436768dc951c1ac4d4b66975a413
+
+Gate / Metric                  | V19b (0.729G)   | V20c (0.878G)       | V17f (0.981G)    | V6.8 (1.289G)
+-------------------------------|-----------------|---------------------|------------------|----------------
+AR+NAR GGUF Size               | 0.729 GiB       | 0.878 GiB (+0.148G) | 0.981 GiB        | 1.289 GiB
+TOTAL Package (incl. FP16 VAE) | 0.977 GiB       | 1.125 GiB           | 1.228 GiB        | 1.536 GiB
+G1 Paired MR-STFT / CLAP A2A   | 5.23 dB / .9868 | 4.53 dB / .9900     | 4.16 dB / .9968  | 3.49 dB / .9980
+G1 Paired BandCorr (Hi)        | 0.971 (0.979)   | 0.983 (0.987)       | 0.990 (0.992)    | 0.995 (0.997)
+G2 Free-12 PQ / CE / CU        | 8.02/7.72/8.03  | 8.03 / 7.80 / 8.08  | 8.07/7.79/8.10   | 8.08/7.86/8.09
+G3 CLAP PromptCos / DistCos    | .626 / .9755    | .642 / .9769        | .629 / .9744     | .624 / .9913
+G3B Sax Matches / Min Score    | 3/3 / .508      | 3/3 / .510 (.62/.60)| 3/3 / .522       | 3/3 / .518
+G5 4-Stem Pass / Avg Voc dB    | 8/12 / -31.7 dB | 9/12 / -36.1 dB     | 10/12 / -38.3 dB | 5/12 / -28.4 dB
+G6 ABC_OK / Runaways / Med     | 11/12 / 0 / 776c| 12/12 / 0 / 1404c   | 12/12 / 0 / 1417c| 12/12 / 0 / 1122c
+G8 Hist-15 / Worst Tail PQ     | 11/15 / 7.25    | 15/15 / 7.34 (.904) | 15/15 / 7.47     | 13/15 / 6.75
+G9 W4 Mud / Air / P6 dMud      | 32.5% / 2.31%   | 30.6% / 2.66% /-0.1%| 31.8% / 1.8%     | 33.7% / 2.17%
+G10 0-58s Free-12 / Jazz-9     | 11/12 / 5/9     | 11/12 / 9/9         | 11/12 / -        | 10/12 / 8/9
+G11 KeyMod Free / Jazz         | .068 / .064     | .029 / .046 (in-key)| .032 / -         | .048 / .048
+Brush-vs-Tap CLAP Free / Jazz  | -               | .294 / .264         | -                | .306 / .318
+Drum-Harmony Flow Free / Jazz  | -               | .151 / .131         | -                | .100 / .052
+SYCL Render Speed (Free / P6)  | 3.1-3.5x / 6.1x | 2.0-2.9x / 5.6-5.9x | 2.8x             | 2.4x
