@@ -2,7 +2,9 @@
   <img src="figures/hero_banner.jpg" alt="YUE2_chantless_1.3B — Pure-Instrumental Music Model" width="100%" />
 </p>
 
-# YUE2_chantless_1.3B — Chantless Compact Music Model
+# YUE2_chantless_1.3B — Chantless Compact Music Model RnD
+
+Special thanks to TokenBender for (XChantless) 
 
 **A fast, musical, pure-instrumental local music model (`1.289 GiB` AR+NAR / `1.536 GiB` all-in, internal build `V6.8`) + full open research dump built to support TokenBender's Chantless research.**
 
