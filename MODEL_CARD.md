@@ -25,19 +25,13 @@ A studio-grade, musical, pure-instrumental 48 kHz music generation model (`1.29 
 
 Direct unedited outputs from this exact `1.29 GiB` (`1.54 GiB` all-in) GGUF checkpoint rendered locally on `audiocpp_cli` (~24s generation time per 58s track):
 
-**1. Warm Hollow-Body Guitar (`guitar01_warm_hollow` · V6.8)** — `-49.9 dB` 4-stem vocal floor, `keyMod 0.103`, Gate 11 PASS ([download MP3](samples/guitar_v68.mp3))
+**1. Warm Hollow-Body Guitar (`guitar01_warm_hollow` · V6.8)** — `-49.9 dB` 4-stem vocal floor, `keyMod 0.103`, Gate 11 PASS ([direct MP3](https://huggingface.co/Frosty40/YUE2_chantless_1.3B/resolve/main/samples/guitar_v68.mp3))
 
-<audio controls preload="metadata">
-  <source src="samples/guitar_v68.mp3" type="audio/mpeg">
-  Your browser does not support the audio element.
-</audio>
+<audio controls src="https://huggingface.co/Frosty40/YUE2_chantless_1.3B/resolve/main/samples/guitar_v68.mp3"></audio>
 
-**2. Miles Noir Trumpet (`jazz03_miles_silent_noir` · V6.8)** — breathing space, `keyMod 0.077`, Gate 10 & 11 PASS, zero sub-bass whoomps ([download MP3](samples/miles_v68.mp3))
+**2. Miles Noir Trumpet (`jazz03_miles_silent_noir` · V6.8)** — breathing space, `keyMod 0.077`, Gate 10 & 11 PASS, zero sub-bass whoomps ([direct MP3](https://huggingface.co/Frosty40/YUE2_chantless_1.3B/resolve/main/samples/miles_v68.mp3))
 
-<audio controls preload="metadata">
-  <source src="samples/miles_v68.mp3" type="audio/mpeg">
-  Your browser does not support the audio element.
-</audio>
+<audio controls src="https://huggingface.co/Frosty40/YUE2_chantless_1.3B/resolve/main/samples/miles_v68.mp3"></audio>
 
 ## Quick Facts & Honest Size Accounting
 
