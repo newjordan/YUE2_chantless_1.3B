@@ -4,9 +4,9 @@
 
 # YUE2_chantless_1.3B — Chantless Compact Music Model RnD
 
-Special thanks to TokenBender for (XChantless) 
+Special thanks to **TokenBender** for [**Chantless (`DeusExperiments/chantless`)**](https://github.com/DeusExperiments/chantless) ([Hugging Face](https://huggingface.co/TokenBender/Chantless) · [Research Post](https://deusexperiments.com/research/how-do-models-lose-weight-without-crying/)).
 
-**A fast, musical, pure-instrumental local music model (`1.289 GiB` AR+NAR / `1.536 GiB` all-in, internal build `V6.8`) + full open research dump built to support TokenBender's Chantless research.**
+**A fast, musical, pure-instrumental local music model (`1.289 GiB` AR+NAR / `1.536 GiB` all-in, internal build `V6.8`) + full open research dump built to support TokenBender's [Chantless](https://github.com/DeusExperiments/chantless) research.**
 
 - **Model Weights (Hugging Face):** [`Frosty40/YUE2_chantless_1.3B`](https://huggingface.co/Frosty40/YUE2_chantless_1.3B)
 - **Research, Scripts, Figures & Receipts (GitHub):** [`newjordan/YUE2_chantless_1.3B`](https://github.com/newjordan/YUE2_chantless_1.3B)
@@ -17,7 +17,7 @@ Compresses the **original upstream full 16-bit (`BF16`) [`m-a-p/YuE2-3B`](https:
 
 ## Thank You, TokenBender
 
-Huge thank you to my buddy **TokenBender** for creating the **Chantless** instrumental music line, the `specvocab` architecture, and pushing local 48 kHz music generation forward on `audiocpp_cli`. TokenBender's Chantless work is the reason I ran this research.
+Huge thank you to my buddy **TokenBender** for creating [**Chantless**](https://github.com/DeusExperiments/chantless) — the capability-extraction, late-layer neuron-switching, and compact GGUF compression framework that inspired and motivated this research on YuE2-3B (`specvocab` + `audiocpp_cli`). TokenBender's Chantless work is the reason I ran this research.
 
 Why we are releasing **`YUE2_chantless_1.3B` (`V6.8`)** first (ahead of our experimental sub-1 GiB `V19b`/`V20c` compression runs):
 - Listening head-to-head on full 58-second renders (`guitar01`, `09_miles`, `sax01`–`03`, jazz trios), **`V6.8` simply sounds like real studio music**: warm hollow-body guitar resonance, breathing silence, real harmonic progression (`8/12 + 7/9` Rule-of-Three), silky brushed drums, and **zero sub-bass whoomps or 2-bit pitch warbles**.
@@ -159,4 +159,4 @@ audiocpp_cli \
 
 - Original research writeups, training/quantization scripts, figure generation code, and evaluation scripts in this repository are released under the **MIT License** ([`LICENSE`](LICENSE)).
 - Upstream YuE2-3B / Chantless model weights remain subject to their respective upstream model licenses.
-- Huge thanks to **TokenBender** for the Chantless research foundation and `audiocpp_cli` ecosystem, and to the **YuE2** and **ggml** communities.
+- Huge thanks to **TokenBender** for [**Chantless**](https://github.com/DeusExperiments/chantless) ([`TokenBender/Chantless`](https://huggingface.co/TokenBender/Chantless)), and to the **YuE2**, **`audiocpp_cli`**, and **ggml** communities.

@@ -13,11 +13,13 @@ tags:
 pipeline_tag: text-to-audio
 ---
 
-# YUE2_chantless_1.3B (`1.29 GiB` AR+NAR / `1.54 GiB` All-In)
+# YUE2_chantless_1.3B — Chantless Compact Music Model RnD
+
+Special thanks to **TokenBender** for [**Chantless (`DeusExperiments/chantless`)**](https://github.com/DeusExperiments/chantless) ([Hugging Face](https://huggingface.co/TokenBender/Chantless) · [Research Post](https://deusexperiments.com/research/how-do-models-lose-weight-without-crying/)).
 
 ![YUE2_chantless_1.3B — Pure-Instrumental Music Model](figures/hero_banner.jpg)
 
-A studio-grade, musical, pure-instrumental 48 kHz music generation model (internal build **`V6.8-Body-Modulate-Brush`**) built on **YuE2-3B** and **TokenBender's Chantless** architecture (`specvocab` + native `audiocpp_cli`).
+A studio-grade, musical, pure-instrumental 48 kHz music generation model (`1.29 GiB` AR+NAR / `1.54 GiB` All-In; internal build **`V6.8-Body-Modulate-Brush`**) built on **YuE2-3B** (`specvocab` + native `audiocpp_cli`) and inspired by **TokenBender's [Chantless](https://github.com/DeusExperiments/chantless)** framework.
 
 - **Companion GitHub Research Dump (code, audio isolation maps, 11-gate audit suite, all 7 figures & verbatim receipts):** [`newjordan/YUE2_chantless_1.3B`](https://github.com/newjordan/YUE2_chantless_1.3B)
 - **Original Upstream [`m-a-p/YuE2-3B`](https://huggingface.co/m-a-p/YuE2-3B) + [`m-a-p/YuE2-Vae`](https://huggingface.co/m-a-p/YuE2-Vae) (Full 16-bit Weights):** `6.763 GiB` (`7.261 GB`) AR+NAR + `0.494 GiB` (`0.531 GB`) upstream VAE = **`7.257 GiB` (`7.792 GB`) all-in**
@@ -30,7 +32,7 @@ A studio-grade, musical, pure-instrumental 48 kHz music generation model (intern
 
 ## Credits & Acknowledgements
 
-Huge thank you to my buddy **TokenBender** for creating the **Chantless** instrumental music line, `specvocab` work, and `audiocpp_cli` ecosystem — TokenBender's Chantless project is why this research exists. This model and its companion open research dump ([`README.md`](README.md), [`RESEARCH_REPORT.md`](RESEARCH_REPORT.md)) are shared to support TokenBender's Chantless research and give people a genuinely musical, compact, fast local music generator.
+Huge thank you to my buddy **TokenBender** for creating [**Chantless**](https://github.com/DeusExperiments/chantless) ([`TokenBender/Chantless`](https://huggingface.co/TokenBender/Chantless)) — the capability-extraction, late-layer neuron-switching, and compact GGUF compression framework that inspired this work on YuE2-3B (`specvocab` + `audiocpp_cli`). This model and its companion open research dump ([`newjordan/YUE2_chantless_1.3B`](https://github.com/newjordan/YUE2_chantless_1.3B)) are shared to support TokenBender's Chantless research and give people a genuinely musical, compact, fast local music generator.
 
 ## Why `YUE2_chantless_1.3B` (`V6.8`) Is Our Flagship Release
 

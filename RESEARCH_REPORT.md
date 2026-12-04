@@ -12,7 +12,7 @@
 
 The **original upstream full 16-bit (`BF16`) [`m-a-p/YuE2-3B`](https://huggingface.co/m-a-p/YuE2-3B) weights** weigh **`6.763 GiB` (`7.261 GB`)** (`model.safetensors`, full `184,704` untied vocabulary) plus **`0.494 GiB` (`0.531 GB`)** for the upstream [`m-a-p/YuE2-Vae`](https://huggingface.co/m-a-p/YuE2-Vae) (**`7.257 GiB` / `7.792 GB` all-in**).
 
-Our research explored two regimes on top of TokenBender's **Chantless** `specvocab` + `audiocpp_cli` stack:
+Our research explored two compression and capability-extraction regimes inspired by TokenBender's [**Chantless**](https://github.com/DeusExperiments/chantless) framework on top of the YuE2-3B `specvocab` + `audiocpp_cli` stack:
 1. **Unpruned 3/4-bit Studio Regime (`YUE2_chantless_1.3B` / `V6.8`, `1.289 GiB` AR+NAR / `1.536 GiB` all-in):**
    - `5.25×` smaller AR+NAR (`4.72×` all-in) than original 16-bit weights.
    - Keeps **100% of the `6144`-wide AR & NAR MLPs**, **ALL 28 AR attention layers in `Q4_K`**, and **ALL 28 NAR layers in `IQ3_S`** — **zero 2-bit quantization and zero `IQ3_XXS` anywhere**.
