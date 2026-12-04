@@ -21,6 +21,26 @@ Special thanks to **TokenBender** for [**Chantless (`DeusExperiments/chantless`)
 
 A studio-grade, musical, pure-instrumental 48 kHz music generation model (`1.29 GiB` AR+NAR / `1.54 GiB` All-In; internal build **`V6.8-Body-Modulate-Brush`**) built on **YuE2-3B** (`specvocab` + native `audiocpp_cli`) and inspired by **TokenBender's [Chantless](https://github.com/DeusExperiments/chantless)** framework.
 
+## Listen to Model Output (58s Full Renders · 48 kHz Stereo)
+
+Direct unedited outputs from this exact `1.29 GiB` (`1.54 GiB` all-in) GGUF checkpoint rendered locally on `audiocpp_cli` (~24s generation time per 58s track):
+
+**1. Warm Hollow-Body Guitar (`guitar01_warm_hollow` · V6.8)** — `-49.9 dB` 4-stem vocal floor, `keyMod 0.103`, Gate 11 PASS ([download MP3](samples/guitar_v68.mp3))
+
+<audio controls preload="metadata">
+  <source src="samples/guitar_v68.mp3" type="audio/mpeg">
+  Your browser does not support the audio element.
+</audio>
+
+**2. Miles Noir Trumpet (`jazz03_miles_silent_noir` · V6.8)** — breathing space, `keyMod 0.077`, Gate 10 & 11 PASS, zero sub-bass whoomps ([download MP3](samples/miles_v68.mp3))
+
+<audio controls preload="metadata">
+  <source src="samples/miles_v68.mp3" type="audio/mpeg">
+  Your browser does not support the audio element.
+</audio>
+
+## Quick Facts & Honest Size Accounting
+
 - **Companion GitHub Research Dump (code, audio isolation maps, 11-gate audit suite, all 7 figures & verbatim receipts):** [`newjordan/YUE2_chantless_1.3B`](https://github.com/newjordan/YUE2_chantless_1.3B)
 - **Original Upstream [`m-a-p/YuE2-3B`](https://huggingface.co/m-a-p/YuE2-3B) + [`m-a-p/YuE2-Vae`](https://huggingface.co/m-a-p/YuE2-Vae) (Full 16-bit Weights):** `6.763 GiB` (`7.261 GB`) AR+NAR + `0.494 GiB` (`0.531 GB`) upstream VAE = **`7.257 GiB` (`7.792 GB`) all-in**
 - **AR + NAR GGUF (`yue2-3b-q8_0.gguf`):** **`1.2892 GiB`** (`1,320.13 MiB` / `1,384,256,000 B`) — **`5.25×` smaller (`-80.9%`)** than original 16-bit `m-a-p/YuE2-3B`
