@@ -157,6 +157,6 @@ audiocpp_cli \
 
 ## License & Attribution
 
-- Original research writeups, training/quantization scripts, figure generation code, and evaluation scripts in this repository are released under the **MIT License** ([`LICENSE`](LICENSE)).
+- Original research writeups, training/quantization scripts, figure generation code, and evaluation scripts in this repository are released under the **MITNC-1.0 License** (MIT + NO CLAUDE, [`LICENSE`](LICENSE)).
 - Upstream YuE2-3B / Chantless model weights remain subject to their respective upstream model licenses.
 - Huge thanks to **TokenBender** for [**Chantless**](https://github.com/DeusExperiments/chantless) ([`TokenBender/Chantless`](https://huggingface.co/TokenBender/Chantless)), and to the **YuE2**, **`audiocpp_cli`**, and **ggml** communities.
